@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data:; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; media-src 'self' file: data:; object-src 'none'; form-action 'none';">
+<title>63　｜　乔治·拉塞尔影像集</title>
+<style>*{box-sizing:border-box}
+:root{--pine:#092625;--mist:#8fa9a1;--ink:#0c2826;--paper:#faf7ed;--lime:#ddf18a;--tone:var(--lime);--grey:#536a63;--line:#cbd0c3;--ser:"Songti SC","STSong","Noto Serif CJK SC",serif;--display:Baskerville,"Times New Roman",serif;--mono:Menlo,Consolas,"PingFang SC",monospace}
+html,body,h1,h2,h3,p,figure,ol,li{padding:0;margin:0}
+[hidden]{display:none!important}
+html{background:var(--pine);color:var(--paper);scroll-padding-top:18px}
+body{font-family:"Helvetica Neue","PingFang SC","Microsoft Yahei",sans-serif;line-height:1.62;-webkit-font-smoothing:antialiased}
+small,.small{font-family:var(--mono);letter-spacing:.07em;font-size:11px;font-weight:400}
+button,a,input,video,audio{touch-action:manipulation}
+button{color:inherit;background:none;border:0;padding:0;font:inherit;text-align:inherit;cursor:pointer}
+a{text-decoration:none;color:inherit}
+img,video{display:block;width:100%;height:100%}
+img{object-fit:cover}
+i{font-family:var(--display);font-weight:400;line-height:1.05}
+h1,h2,h3{font-family:var(--ser);line-height:1.23;font-weight:800}
+a:focus-visible,button:focus-visible,summary:focus-visible,audio:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.wrap{width:min(92vw,1480px);margin:auto}
+header{background:var(--pine)}
+.top,.head,.action,.statusline,.rowtop,.ledgerHead,footer .wrap,summary,.sectionLabel{display:flex;align-items:center;justify-content:space-between}
+.top{height:85px;border-bottom:1px solid #71918e5c}
+.wordmark,.wordmark b,nav{display:flex;align-items:center}
+.wordmark{gap:16px}
+.wordmark i,footer i{font-size:46px;margin-top:-4px;color:var(--lime)}
+.wordmark>span{height:27px;border-left:1px solid #88a69a9e}
+.wordmark b{font-size:13px;letter-spacing:.13em;line-height:1.55;flex-direction:column;align-items:flex-start}
+.wordmark small{font-size:10px;color:#a3c0b7;letter-spacing:.235em}
+nav{gap:clamp(18px,3.2vw,58px);font-size:14px;font-weight:500}
+nav a:hover,footer a:hover{color:var(--lime)}
+.dark{padding-top:clamp(22px,2.3vw,38px);padding-bottom:clamp(36px,4vw,68px)}
+.stage{display:grid;align-items:stretch;grid-template-columns:minmax(0,2.38fr) minmax(295px,1fr);gap:clamp(26px,3.6vw,65px)}
+.view{align-self:center;overflow:hidden;position:relative;background:#010c0b;aspect-ratio:16/9;width:100%;display:grid;place-items:center}
+.view video{position:absolute;inset:0;object-fit:contain;background:transparent;z-index:2}
+.view:not(.portrait):not(.started) video{object-fit:cover;object-position:var(--pos,center)}
+.view.portrait:not(.started) video{object-fit:cover;object-position:var(--pos,center)}
+.curtain{position:absolute;inset:0;display:none;align-items:center;justify-content:space-between;padding:0 5%;color:var(--tone)}
+.portrait .curtain{display:flex}
+.curtain p{text-align:right;font-size:clamp(16px,2.8vw,40px);line-height:1.08;font-weight:900}
+.curtain i{font-size:clamp(68px,10.6vw,156px)}
+.coverPlay{z-index:3;position:absolute;inset:0;display:flex;padding:4.5%;align-items:flex-end;justify-content:flex-start;background:linear-gradient(45deg,#001a1a59 0%,transparent 38%)}
+.coverPlay .playTri{width:clamp(48px,5.5vw,82px);height:auto;aspect-ratio:1;border:1px solid #fffedae0;border-radius:50%;background:#0d25234c;display:grid;place-items:center;backdrop-filter:blur(5px);color:white}
+.playTri:before{content:"";display:block;width:0;height:0;border-top:7px solid transparent;border-bottom:7px solid transparent;border-left:11px solid currentColor;margin-left:2px}
+.coverPlay .playTri:before{border-width:11px 0 11px 18px;margin-left:5px}
+.coverPlay:hover .playTri{background:var(--tone);color:var(--ink);border-color:var(--tone)}
+.started .coverPlay{display:none}
+.error{z-index:5;background:var(--paper);color:var(--ink);padding:1em;position:relative;font-size:14px;margin:10%}
+#about{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:2% 0}
+#location{color:var(--tone);font-size:clamp(10px,.9vw,13px);letter-spacing:.09em}
+.titles{margin:clamp(14px,1.8vw,30px) 0 0}
+h1{font-size:clamp(42px,4.45vw,74px);letter-spacing:-.038em;line-height:1.12;word-break:keep-all}
+h1.long{font-size:clamp(32px,3.21vw,52px)}
+h1.english{font-family:var(--display);letter-spacing:-.049em;font-size:clamp(50px,5.45vw,88px)}
+#en{display:block;margin:10px 0 0 1px;color:var(--tone);font-size:clamp(21px,1.9vw,32px);line-height:1.14}
+.format{display:flex;align-items:center;gap:16px;color:#a1beb6;letter-spacing:.025em;margin:clamp(12px,1.3vw,24px) 0}
+.format b{color:var(--paper);font-weight:400}
+.format span:before{content:"/";margin-right:16px;color:#72988c}
+#copy{font-size:clamp(14px,1.15vw,18px);line-height:1.87;color:#e6ece4;letter-spacing:.02em;text-wrap:pretty}
+.action{margin-top:clamp(18px,2.5vw,42px);gap:24px;justify-content:flex-start;font-size:14px;font-weight:600}
+.mainAct{display:inline-flex;align-items:center;padding:12px 23px;border-radius:50px;background:var(--tone);color:var(--ink);gap:11px;white-space:nowrap}
+.mainAct:hover{background:white}
+.mainAct.paused .playTri:before{margin:0;width:5px;height:14px;border-width:0 4px;border-style:solid}
+#all{color:#f1f5e6}
+.statusline{margin-top:18px;padding-top:11px;border-top:1px solid #71918e5c;font-size:12px;color:#a9c2bc}
+.statusline a:hover,#all:hover{color:var(--tone)}
+#program{margin-top:clamp(25px,3vw,44px)}
+.head{border-bottom:1px solid #71918e5c;margin-bottom:17px;padding-bottom:12px}
+.head h2{font-size:22px}
+.head .small{color:#a5bab2}
+#strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.36vw,20px)}
+.entry{display:block}
+.entry .still{display:block;position:relative;width:100%;aspect-ratio:1.93;overflow:hidden}
+.entry .still:after{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#04181370,transparent 37%,transparent 69%,#04181394)}
+.entry .still i,.entry .still small{position:absolute;z-index:2;color:#fff;text-shadow:0 1px 6px #000}
+.entry .still i{font-size:26px;top:8px;left:12px}
+.entry .still small{bottom:8px;right:11px;letter-spacing:.03em}
+.entry strong{display:block;margin:10px 0 0;font-weight:500;font-size:clamp(14px,1.32vw,20px)}
+.entry:hover,.entry[aria-pressed=true]{color:var(--tone)}
+.entry[aria-pressed=true] .still{outline:2px solid var(--tone);outline-offset:3px}
+.paper{background:var(--paper);color:var(--ink);padding:0 0 55px}
+#notes,.creditGrid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1fr);gap:9%}
+#notes{padding:65px 0 50px;align-items:start}
+.sectionLabel{justify-content:flex-start;gap:15px;color:#486357;font-size:13px;font-weight:500}
+.sectionLabel em{font:italic 28px var(--display)}
+.sectionLabel span{display:flex;gap:14px;align-items:center}
+.sectionLabel span:before{content:"";height:1px;width:34px;background:var(--grey)}
+#tag{font-size:clamp(32px,3.15vw,54px);letter-spacing:-.05em;margin:22px 0 17px;text-wrap:balance}
+#secret,.creditGrid p,.prints p,.audio p{font-size:15px;color:var(--grey);line-height:1.93;text-wrap:pretty}
+.rowtop h3,.creditGrid h3{font-size:23px}.rowtop{padding-bottom:16px}
+#jumps button,.fact{display:flex;align-items:baseline;border-top:1px solid var(--line);width:100%;padding:12px 0;gap:20px;font-weight:500;font-size:15px}
+#jumps time{font-family:var(--mono);font-size:13px;color:#4c6a60}
+#jumps button b,.fact b{margin-left:auto;font-weight:400}
+#jumps button:hover,.fact:hover,.ledger button:hover,.prints a:hover h3,.csvs a:hover{color:#008276}
+#extras{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+#extras a{font-size:13px;border:1px solid #62746b80;border-radius:25px;padding:7px 14px}
+#extras a:hover{background:var(--ink);color:var(--paper)}
+summary{padding:21px 0;border-block:1px solid #b2beb5;list-style:none;cursor:pointer;gap:15px}
+summary::-webkit-details-marker{display:none}
+summary span{font-size:13px;color:var(--grey)}
+summary strong{color:var(--ink);font-size:17px}
+summary:hover{border-color:var(--ink)}
+.openClose{font-size:26px;line-height:1;color:var(--ink);font-weight:300}
+details[open] summary .openClose{transform:rotate(45deg)}
+.creditGrid{padding-top:30px;padding-bottom:25px;gap:6%}
+.creditGrid p{font-size:14px;margin:13px 0}
+.creditGrid h3{margin-bottom:18px}
+.fact{font-size:14px;line-height:1.4;padding:10px 0}
+.ledgerHead{border-bottom:1px solid var(--line);padding-bottom:13px;font-size:13px;color:var(--grey);gap:20px;flex-wrap:wrap}
+.ledgerHead strong{color:var(--ink);font-size:18px}
+.ledger .line{display:grid;grid-template-columns:148px 42px minmax(190px,1.6fr) minmax(200px,1fr) 154px;gap:12px;padding:11px 0;font-size:13px;border-bottom:1px solid #c3ccc1c7;align-items:baseline}
+.ledger .time{font:12px var(--mono);text-align:left;white-space:nowrap}
+.ledger .kind{color:var(--grey);font-size:12px}
+.ledger .cite,a.und,.regular a,.csvs a,.ledger .image{text-decoration:underline;text-underline-offset:.24em;text-decoration-color:#1a483b61}
+.ledger .cite{overflow-wrap:anywhere}
+.ledger .orig{font:12px var(--mono);color:var(--grey)}
+.csvs{display:flex;gap:24px;margin-top:22px;font-size:14px}
+#keepsakes{padding-top:72px}
+.paperHead{border-color:var(--line);padding-bottom:20px;margin-bottom:28px}
+.paperHead h2,.audio h2{font-size:clamp(26px,2.7vw,43px)}
+.paperHead .small{color:var(--grey)}
+.prints,.audio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3%}
+.prints figure{display:block;aspect-ratio:1.75;position:relative;overflow:hidden;background:#e7e3d4}
+.prints figure img{position:absolute;object-position:center 15%}
+.prints p{font-size:14px}
+.prints h3{font-size:clamp(19px,1.8vw,27px);margin:22px 0 10px}
+.prints h3 span,.recordName span{font-size:20px;float:right;font-family:var(--mono);font-weight:400}
+.art2 h3{font-family:var(--display);font-size:clamp(22px,2.05vw,32px);line-height:1.07}
+.art3 figure{display:grid;place-items:center;container-type:inline-size;background:#d4d5c5}
+.ticket{display:grid;grid-template-columns:75% 25%;width:84%;background:var(--paper);box-shadow:2px 5px 9px #14211c25;transform:rotate(-5deg);font-family:var(--mono);line-height:1}
+.ticket>div{padding:4.7cqw}
+.ticket>i{display:grid;place-items:center;font-size:10cqw;border-left:1px dashed var(--pine);background:var(--lime)}
+.ticket strong{display:block;font-size:5.8cqw;margin:4.2cqw 0 3cqw;font-family:var(--ser)}
+.ticket strong i{font-size:8.4cqw}
+.ticket small,.ticket b{display:block;font-size:2cqw;font-weight:400}
+.audio{border-top:1px solid var(--line);padding:45px 0;margin-top:54px;align-items:center}
+.audio h2{font-size:29px;margin:8px 0 12px}.audio p{font-size:14px}
+.recordName{display:block;font-size:18px;margin-bottom:11px;font-weight:600;line-height:1.6}
+.recordName i{font-size:20px;margin-left:5px}
+audio{width:100%;height:45px;color-scheme:light}
+footer .wrap{height:118px;font-size:13px}footer .wrap div{display:flex;align-items:center;gap:12px}
+footer span{font:10px var(--mono);letter-spacing:.08em}
+@media(max-width:1100px){
+ .stage{grid-template-columns:minmax(0,1.94fr) minmax(282px,1fr);gap:25px}
+ #about{padding:0}
+ #copy{line-height:1.62}
+ .action{margin-top:18px;gap:18px}
+ .mainAct{padding:10px 17px}.statusline{margin-top:13px;padding-top:9px}
+ .ledger .line{grid-template-columns:143px 38px 1.4fr 1fr 144px;gap:7px}
+ .titles{margin-top:10px}h1{font-size:39px}
+ #en{margin-top:5px}.format{margin:11px 0}
+ .ticket>div{padding:4.3cqw}
+}
+@media(max-width:905px){
+ .stage{display:block}.view{aspect-ratio:16/9}
+ #about{margin-top:23px;display:grid;grid-template-columns:1fr 1fr;gap:14px 30px}
+ #location{grid-area:1/1}.titles{grid-area:2/1;margin-top:0}.format{grid-area:3/1;align-self:start;margin:4px 0}
+ #copy{grid-area:1/2/3/3;align-self:end}.action{grid-area:3/2;margin:0}.statusline{grid-area:4/1/5/3;margin:0}
+ #notes{gap:5%;padding:40px 0} #keepsakes{padding-top:44px}
+ .entry .still{aspect-ratio:1.48}.entry .still i{font-size:21px}
+ .creditGrid{grid-template-columns:1fr;gap:23px}
+ .ledger .line{grid-template-columns:135px 42px 1fr;gap:6px}
+ .line .orig{grid-column:1/3;grid-row:2}.line .cite{grid-column:3}.line .image{grid-column:1/3;grid-row:2}
+ .audio{grid-template-columns:1fr 1fr;gap:20px}.audio>div:first-child{grid-column:1/-1}
+}
+@media(max-width:680px){
+ .top{height:68px}.wordmark{gap:8px}.wordmark i{font-size:32px}.wordmark b{font-size:9.4px}.wordmark small{font-size:7px}
+ .wordmark>span{height:23px}nav{font-size:12px;gap:12px}nav a:nth-child(2){display:none}
+ .wrap{width:91%}.stage{display:block}.dark{padding-top:14px}
+ #about{display:block;margin-top:20px}.titles{margin-top:10px}
+ h1{font-size:40px}h1.english{font-size:50px}#cn.long{font-size:32px}
+ .format{margin:14px 0 10px}#copy{font-size:14px;line-height:1.76}
+ .action{margin-top:20px;gap:26px}.mainAct{padding:11px 24px}
+ .statusline{margin-top:17px}
+ .view.portrait{aspect-ratio:9/13;max-height:73svh}.portrait .curtain{display:none}
+ .coverPlay .playTri:before{border-width:8px 0 8px 13px}
+ #program{margin-top:29px}.head{padding:0 0 12px}.head h2{font-size:20px}.head .small{font-size:9px}
+ #strip{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+ .entry .still{aspect-ratio:1.9}.entry strong{margin-top:6px;font-size:14px}
+ .entry .still i{font-size:19px;left:7px;top:5px}
+ #notes,.prints,.audio{display:block;gap:0}
+ #tag{font-size:31px;margin:12px 0}.jumpCol{padding-top:28px}
+ #jumps button{gap:14px;font-size:14px;padding:11px 0}#jumps time{font-size:12px}
+ summary strong{font-size:16px}summary span{font-size:12px}
+ .ledger .line{display:grid;grid-template-columns:39px 1fr;align-items:center;padding:16px 0}
+ .ledger .kind{grid-area:1/1}.ledger .time{grid-area:1/2}
+ .line .desc{grid-column:1/-1;font-size:14px}
+ .line .cite{grid-column:1/-1;font-size:13px}
+ .line .orig,.line .image{grid-column:1/-1;grid-row:auto;font-size:12px}
+ .prints>a,.prints>div{display:block;margin-bottom:25px}
+ .prints h3{font-size:22px;margin:15px 0 7px}.art2 h3{font-size:25px}
+ .paperHead h2{font-size:25px}.paperHead{margin-bottom:21px}
+ .audio{padding:34px 0;margin-top:36px}.audio h2{font-size:25px}
+ .record{margin-top:30px}.recordName{font-size:16px}
+ .paper{padding-bottom:38px}footer .wrap{height:82px}footer i{font-size:28px}footer span{font-size:8.5px}
+}
+@media(max-width:370px){.wordmark>span,.wordmark>b{display:none}footer span{font-size:7px}.entry strong{font-size:12px}}
+@media print{.dark,header,footer,.audio{display:none}.paper{background:white}.prints{display:flex}.wrap{width:100%}}
+
+
+.fullcut{color:var(--lime);font-size:14px}
+.fullcut span{font-family:var(--mono);font-size:13px}
+.fullcut:hover,.navRadio:hover{text-decoration:underline;text-underline-offset:5px}
+.navRadio{color:var(--lime)}
+.bonus{background:var(--pine);color:var(--paper);display:flex;align-items:center;gap:32px;margin-top:42px;padding:26px 36px}
+.bonus i{font-size:76px;color:var(--lime)}
+.bonus strong{font:700 27px/1.3 var(--ser)}.bonus p{font-size:15px;color:#cedfd5;margin-top:7px}
+.bonus b{margin-left:auto;white-space:nowrap;font-size:15px;font-weight:500;color:var(--lime)}
+.bonus:hover b{text-decoration:underline;text-underline-offset:5px}
+.csvs{flex-wrap:wrap;gap:11px 24px}
+@media(max-width:790px){.bonus{margin-top:20px;padding:21px;gap:18px}.bonus i{font-size:57px}.bonus p,.bonus b{font-size:13px}.bonus strong{font-size:23px}}
+@media(max-width:680px){.navRadio span{display:none}.fullcut,.fullcut span{font-size:12px}.bonus{display:grid;grid-template-columns:auto 1fr;gap:4px 20px}.bonus i{font-size:48px;align-self:start}.bonus b{grid-column:2;margin:0}.bonus p{margin:5px 0 8px}.csvs{gap:10px 17px;font-size:13px}}
+@media(max-width:445px){.wordmark>span,.wordmark>b{display:none}.wordmark i{font-size:38px}nav{gap:17px}}
+@media(max-width:340px){nav{gap:9px}}
+@media print{.bonus{display:none}}
+
+.features{display:flex;align-items:center;gap:18px;font-size:14px}
+.features .subcut{font-size:13px;color:#c8dad6}
+.features .subcut:hover{text-decoration:underline;text-underline-offset:5px}
+.features .subcut span{font:11px var(--mono)}
+@media(max-width:540px){.features{gap:13px}.features .subcut{font-size:12px}.features .subcut span{display:none}}
+@media(max-width:345px){.features{gap:8px}.features .subcut,.features .fullcut,.features .fullcut span{font-size:11px}.head h2{font-size:18px}}
+</style>
+<body>
+<header id="top"><div class="wrap top">
+ <div class="wordmark"><i>63</i><span></span><b>GEORGE RUSSELL<small>THE COLLECTION</small></b></div>
+ <nav><a href="#program">片单</a><a href="#notes">影片手记</a><a href="#archive">出处</a><a href="#keepsakes">纪念册</a><a class="navRadio" href="Book/Radio.html" target="_blank" rel="noopener"><span>63 号</span>电台 ↗</a></nav>
+</div></header>
+<main>
+<div class="dark">
+ <section class="wrap" id="screen">
+ <div class="stage">
+  <div class="view">
+    <div class="curtain" aria-hidden="true"><p>GEORGE<br>RUSSELL</p><i>63</i></div>
+    <video id="player" playsinline controls preload="metadata" aria-label="放映机"></video>
+    <button id="coverplay" class="coverPlay" aria-label="播放本片"><span class="playTri"></span></button>
+    <p class="error" hidden>此浏览器没有读到本地视频。请保留影集原有的目录结构，也可以点「打开 MP4」。</p>
+  </div>
+  <article aria-live="polite" id="about">
+   <span class="small" id="location"></span>
+   <div class="titles"><h1 id="cn"></h1><i id="en"></i></div>
+   <div class="format small"><b id="duration"></b><span id="shape"></span><span id="lang">原声 · 中文字幕</span></div>
+   <p id="copy"></p>
+   <div class="action"><button type="button" id="play" class="mainAct"><span class="playTri"></span><span>播放本片</span></button><button type="button" id="all">连播五部　↗</button></div>
+   <div class="statusline"><span id="status"></span><a id="direct" href="#" target="_blank" rel="noopener">打开 MP4　↗</a></div>
+  </article>
+ </div>
+ <section id="program">
+   <div class="head"><h2>五部短片</h2><div class="features"><a class="subcut" href="Extras/63-Mobile.mp4" target="_blank" rel="noopener">随身版<span>　85 MB</span> ↗</a><a class="fullcut" href="63.mp4" target="_blank" rel="noopener">打开横屏合辑　<span id="total"></span>　↗</a></div></div>
+   <div id="strip" aria-label="选择影片"></div>
+ </section>
+ </section>
+</div>
+<div class="paper">
+ <section class="wrap" id="notes">
+  <div class="noteCol">
+    <div class="sectionLabel"><em id="num"></em><span id="chosen"></span></div>
+    <h2 id="tag"></h2>
+    <p id="secret"></p>
+    <div id="extras"></div>
+  </div>
+  <div class="jumpCol"><div class="rowtop"><h3>回到那一刻</h3><span class="small">SCENES</span></div><div id="jumps"></div></div>
+ </section>
+ <section class="wrap" id="archive">
+  <details id="credits"><summary><span><strong>影像手记与原始出处</strong>　<span class="picked"></span></span><span class="openClose">＋</span></summary>
+   <div class="creditGrid"><div><h3>这部片怎么剪</h3><div id="footnotes"></div></div><div><h3>查阅原文</h3><div id="facts"></div></div></div>
+   <div class="ledgerHead"><span><strong>逐段记录</strong>　<span id="count"></span></span><p>点片内时间回放，点来源查看原片。引用的时间对应链接内的版本。</p></div>
+   <div class="ledger" id="rows"></div>
+   <div class="csvs"><a href="Index/Cuts.csv" download>五部单片剪辑表　↓</a><a href="Index/Feature.csv" download>合辑时间表　↓</a><a href="Index/References.csv" download>史料索引　↓</a><a href="Index/Radio.csv" download>电台出处　↓</a></div>
+  </details>
+ </section>
+ <section class="wrap" id="keepsakes">
+  <div class="head paperHead"><h2>给看台上的你。</h2><span class="small">KEEPSAKES &nbsp; / &nbsp; 63</span></div>
+  <div class="prints">
+   <a href="Book/Arms.pdf" target="_blank" rel="noopener" class="art1"><figure><img alt="乔治在铃鹿和 Sogo 张开双臂" src="Index/Sogo.jpg"></figure>
+     <h3>手臂张开以后 <span>↗</span></h3><p>一张 A4 纸，两面，三折。沿短边翻页双面打印，顺着两处标线折成 Z 形。</p></a>
+   <a href="Book/Gold-Dust.html" target="_blank" rel="noopener" class="art2"><figure><img alt="卡丁车时期的乔治抱着鲜花和奖杯" src="Index/Kart.jpg"></figure>
+     <h3>Gold Dust <span>↗</span></h3><p>12 厘米见方的双面唱片封套。翻到背面，看两个年纪的他怎么笑。</p></a>
+   <div><a href="Book/Copse.html" target="_blank" rel="noopener" class="art3"><figure><div class="ticket"><div><small>GR　/　63　　SILVERSTONE</small><strong><i>Copse</i> · 弯外</strong><b>2009　/　2024　　 1:25.819</b></div><i>63</i></div></figure><h3>留给你的 63 号座 <span>↗</span></h3></a>
+    <p>点开写下你开始等他出场的那一刻，打印留存。也可以拿一张<a class="und" href="Book/Copse.pdf" target="_blank" rel="noopener">空白票</a>手写。</p></div>
+  </div>
+ </section>
+ <div class="wrap">
+ <a class="bonus" href="Book/Radio.html" target="_blank" rel="noopener">
+  <i>63</i><div><strong>63 号电台</strong><p>六段原声，每段三个选项。认一认赛道，收下你的六站纪念卡。</p></div><b>戴上耳机　↗</b>
+ </a>
+ </div>
+ <section class="wrap audio" id="listen">
+   <div><div class="small">ORIGINAL MUSIC</div><h2>把两首配乐带走。</h2><p>给前两部短片写的配乐，另做了纯音乐版。<br>第一首长 1 分 25.819 秒。第二首长 63 秒。</p></div>
+   <div class="record"><a class="recordName" href="Extras/Outside-Copse.m4a" download>弯外 <i>Outside Copse</i> <span>↓</span></a><audio controls preload="none" aria-label="播放《弯外》" src="Extras/Outside-Copse.m4a"></audio></div>
+   <div class="record"><a class="recordName" href="Extras/First-Call.m4a" download>第一通电话 <i>The First Call</i> <span>↓</span></a><audio controls preload="none" aria-label="播放《第一通电话》" src="Extras/First-Call.m4a"></audio></div>
+ </section>
+ <aside class="wrap"><details id="sources"><summary><span><strong>全辑制作说明</strong>　<span>原声、译文与署名</span></span><span class="openClose">＋</span></summary>
+   <div class="creditGrid regular">
+   <div><h3>关于这套影集</h3>
+     <p>横屏合辑长 5 分钟，内含五个章节。随身版与它剪辑相同，画面为 720p，适合保存在手机里。最后一部按宽屏重新排版，录音与竖屏版相同。想单看三道题，可以在第五部的手记里打开各自的竖屏短片。</p>
+     <p>这是私人收藏版。画面来自既有比赛实录、车队及车手档案、公开采访和观众拍摄。采用剪接、取景、并置、定格和字幕，保留露脸、说话、驾驶时真实的动作。未生成车手肖像、动作、对白或仿声。</p>
+     <p>字幕以中文节译为主。以引号标出的发布会文字、原声对白翻译、赛事说明和写给乔治的车迷寄语分别按语境呈现。趣味题的选择项与释义是车迷创作。译文并非官方字幕。</p>
+     <p>每片的「影像手记与原始出处」列出画面、声音与事实的来源。标注的频道可能是转载者。早期观众视频的清晰度和现场音质有限。外部链接需要联网，部分原片的可用性取决于所在地区。</p>
+   </div>
+   <div><h3>音乐、档案与使用范围</h3>
+     <p>《弯外》《第一通电话》按剪辑点作曲和混音。钢琴使用 Alexander Holm 的 <a target="_blank" rel="noreferrer" href="https://sfzinstruments.github.io/pianos/salamander/">Salamander Grand Piano</a>，采样来自 Tone.js。大提琴、提琴及木吉他采样来自 <a target="_blank" rel="noreferrer" href="https://github.com/nbrosowsky/tonejs-instruments">Tone.js Instruments</a>（flcellogrl、VSCO 2、University of Iowa）。采样按 <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noreferrer">CC BY 3.0</a> 署名，经过移调、包络、滤波、混响与混音。<a href="Index/Samples.csv" download>采样清单 ↓</a></p>
+     <p id="musicinfo">《他听了一星期的歌》节选 DJ Fresh 的 <a target="_blank" rel="noreferrer" href="https://music.apple.com/gb/album/gold-dust/1528760318?i=1528760320&amp;uo=4">2008 年录音</a> 和 <a target="_blank" rel="noreferrer" href="https://music.apple.com/gb/album/gold-dust-radio-edit/1527298278?i=1527298280&amp;uo=4">2010 年 Radio Edit</a>，均取自 Apple Music 公开试听。封套另附 <a target="_blank" rel="noreferrer" href="https://www.youtube.com/watch?v=D-vWg0Oue6w">Ministry of Sound 官方音源</a>。乔治没有说明他在 2011 年听的版本。</p>
+     <p>印刷品点图可查阅原网页。<a href="Index/Stills.csv" download>封面与印刷照片出处 ↓</a>　原素材权利归各权利人。本辑未获 F1、车队、车手或唱片公司的官方背书。对外发布、传播或商用前，请另行取得对应授权。</p>
+   </div></div>
+ </details></aside>
+</div>
+</main>
+<footer><div class="wrap"><div><i>63</i>　<span>THE GEORGE RUSSELL COLLECTION</span></div><a href="#top">回到放映厅　↑</a></div></footer>
+<script>const films=[{"cn":"弯外的男孩","en":"The Boy Outside the Corner","location":"SILVERSTONE   /   2009 – 2024","tag":"十五年，绕回同一个弯。","copy":"2009 年，十一岁的乔治在 Copse 弯外看发车。九年后，他从这个弯的内线超到第二。又过了六年，他在银石拿到主场杆位。","secret":"主片的章节终点就是他在银石的杆位圈速。到 1:25.819 先别关掉，铃鹿还有一位小车迷在等他。","moments":[[2.54,"他第一次看的那场发车"],[10.7,"小时候，他就爱走内线"],[23.96,"九年后，同一个弯"],[44.98,"让他开过去"],[75.76,"隔了三年的两次举手"],[85.819,"彩蛋 · 乔治和 Sogo"]],"facts":[["https://www.mercedesamgf1.com/news/its-more-than-just-a-race-what-the-british-grand-prix-means-to-george","梅赛德斯｜乔治回忆第一次现场看 F1"],["https://www.formula1.com/en/results/2009/races/850/great-britain/starting-grid","F1｜2009 英国站发车顺序"],["https://www.georgerussell63.com/press/home-favourite-russell-wins-from-pole-at-silverstone","乔治官网｜2017 银石 GP3 夺冠"],["https://www.georgerussell63.com/press/double-podium-at-home-for-russell-in-fia-formula-2","乔治官网｜2018 走内线超过德弗里斯"],["https://www.georgerussell63.com/gallery/fia-formula-2-silverstone","乔治官网｜银石 F2 周末相册"],["https://www.formula1.com/en/latest/article/russell-vows-to-go-for-it-in-f1-sprint-after-incredible-home-crowd-roars-him.61lQlewHxO0Drnltr9WU8k","F1｜2021 周五排位第八"],["https://www.formula1.com/en/results/2024/races/1240/great-britain/qualifying","F1｜2024 英国站排位成绩"],["https://www.formula1.com/en/latest/article/watch-ride-onboard-with-russell-for-his-storming-home-pole-lap-around.3NSLOlDsowUXeGp1g2Y9F0","F1｜主场杆位圈"],["https://www.fia.com/news/f1-2024-british-grand-prix-post-qualifying-press-conference-transcript","FIA｜排位赛后采访原文"],["https://www.mercedesamgf1.com/news/japanese-gp-recap-mini-george-and-suzuka-history-for-kimi","梅赛德斯｜2025 铃鹿，George 与 Mini George"]],"notes":["2009 年的赛道影像来自车迷 Jade Bennett。乔治本人在弯外观赛这一点来自他的回忆。这段实拍记录的是那场发车，无法从观众中认出他。","少年照片与采访分别取自个人官网和卡丁车转播摘录，按时期并置。没有将它们认作 2009 年现场或同一场比赛。2018 年的笑脸同样只标到银石周末。","2018 年 F2 冲刺赛从第七位发车，第 18 圈超至第二。转播摘录原有的配乐已静音。2021 年周五 Q3 画面里的圈速为 1:26.971，第八是该场排位的最终名次。2024 年的杆位属于排位赛。","“乔治，你十一岁那年，就站在这个弯外。”是写给他的车迷字幕。看台先举手、他再举手是两次排位的接剪，年份已在画面上区分。","1:25.819 为 MP4 章节标记。50 帧画面在 1:25.820 切换到铃鹿，两者相差 1 毫秒。"],"music":"《弯外》 / Outside Copse","original":"Extras/Outside-Copse.m4a","poster":"gr18pic-03","small_image":"p_grabout_6","thumbpos":"50% 52%","position":"50% 14%","tone":"#d9ef8a","id":"01","t":96,"duration":"01:36","file":"Films/01-Copse.mp4","w":1920,"h":1080,"fps":50,"chapters":[[0,"01　弯外 / Copse"],[17.8,"02　内线 / The inside line"],[32.04,"03　看台 / The grandstand"],[41.8,"04　十五年 / Fifteen years"],[75.76,"05　举起的手 / Thank you"],[85.819,"彩蛋　铃鹿 / Sogo"]],"rows":[{"a":0,"b":2.54,"t":"00:00.00 – 00:02.54","type":"照片","desc":"卡丁车时期，头盔里的眼睛","orig":"","cite":"George Russell","title":"乔治的卡丁车年代 · 6","link":"https://www.georgerussell63.com/about","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/59124bc4c7704131daadf3d3_George%20Russell_1481.jpg"},{"a":2.54,"b":10.7,"t":"00:02.54 – 00:10.70","type":"影像","desc":"2009 英国站发车，Jade Bennett 的观众视角","orig":"00:21.74 – 00:29.90","cite":"Jade Bennett","title":"2009 英国站发车 · Copse 弯外实拍","link":"https://www.youtube.com/watch?v=JspoRQxEfXE&t=21s","file":""},{"a":10.7,"b":17.8,"t":"00:10.70 – 00:17.80","type":"照片","desc":"卡丁车时期的比赛照片与赛后采访，两份资料按时期并置　①","orig":"","cite":"George Russell","title":"乔治的卡丁车年代 · 5","link":"https://www.georgerussell63.com/about","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/5934780bed18325bf4445cfb_12EurPFI6909.JPG"},{"a":10.7,"b":17.8,"t":"00:10.70 – 00:17.80","type":"影像","desc":"卡丁车时期的比赛照片与赛后采访，两份资料按时期并置　②","orig":"00:03.90 – 00:11.00","cite":"Super One / Everything Cars","title":"少年乔治的赛后采访","link":"https://www.youtube.com/watch?v=BdkbZRuOAks&t=3s","file":""},{"a":17.8,"b":18.9,"t":"00:17.80 – 00:18.90","type":"照片","desc":"2017 银石 GP3，乔治在赛车旁举手","orig":"","cite":"George Russell","title":"2017 银石 GP3 · 3","link":"https://www.georgerussell63.com/press/home-favourite-russell-wins-from-pole-at-silverstone","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/596a54706583754088189a3b_MALC7138.jpg"},{"a":18.9,"b":19.34,"t":"00:18.90 – 00:19.34","type":"照片","desc":"2017 银石 GP3，赛车驶过主看台","orig":"","cite":"George Russell","title":"2017 银石 GP3 · 5","link":"https://www.georgerussell63.com/press/home-favourite-russell-wins-from-pole-at-silverstone","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/596a551c192fdf7f98cf3435_MALC5064.jpg"},{"a":19.34,"b":20.66,"t":"00:19.34 – 00:20.66","type":"照片","desc":"2017 GP3 主场获胜，领奖台","orig":"","cite":"George Russell","title":"2017 银石 GP3 · 7","link":"https://www.georgerussell63.com/press/home-favourite-russell-wins-from-pole-at-silverstone","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/596a59c14e84b275faf0706f_MALC7277.jpg"},{"a":20.66,"b":23.18,"t":"00:20.66 – 00:23.18","type":"照片","desc":"2018 银石，靠在红色护栏上的乔治","orig":"","cite":"George Russell","title":"2018 银石 F2 · 5","link":"https://www.georgerussell63.com/press/double-podium-at-home-for-russell-in-fia-formula-2","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/5b3f92ba820435873ca2223c_George%20Russell%20FIA%20F2%20Silverstone%2013.jpg"},{"a":23.18,"b":23.96,"t":"00:23.18 – 00:23.96","type":"照片","desc":"2018 银石，头盔里的眼睛","orig":"","cite":"George Russell","title":"2018 银石周末 · 19","link":"https://www.georgerussell63.com/gallery/fia-formula-2-silverstone","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/5b3f939a54e8596a9dfa82f4_George%20Russell%20FIA%20F2%20Silverstone%207.jpg"},{"a":23.96,"b":30.52,"t":"00:23.96 – 00:30.52","type":"影像","desc":"2018 银石 F2 冲刺赛，第 18 圈，内线超越德弗里斯升至第二","orig":"02:25.14 – 02:31.70","cite":"FIA F2 / Viasat / Mrsanya","title":"2018 银石冲刺赛 · 转播摘录","link":"https://www.youtube.com/watch?v=4lWLjLb8a0E&t=145s","file":""},{"a":30.52,"b":32.04,"t":"00:30.52 – 00:32.04","type":"照片","desc":"2018 银石周末，乔治朝镜头微笑","orig":"","cite":"George Russell","title":"2018 银石周末 · 03","link":"https://www.georgerussell63.com/gallery/fia-formula-2-silverstone","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/5b3f93c5af820d8e55b3a815_George%20Russell%20FIA%20F2%20Silverstone%2019.jpg"},{"a":32.04,"b":33.32,"t":"00:32.04 – 00:33.32","type":"照片","desc":"2021 银石，威廉姆斯时期戴着头盔的乔治","orig":"","cite":"George Russell","title":"2021 英国站 · 3","link":"https://www.georgerussell63.com/press/george-claims-p8-ahead-of-f1s-first-sprint-race-at-silverstone","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/60f1f2abb4cab1e0bb791b99_friday%20sidebar.jpg"},{"a":33.32,"b":38.92,"t":"00:33.32 – 00:38.92","type":"影像","desc":"2021 英国站周五排位，乔治在 Q3 做出 1:26.971，威廉姆斯车库欢呼","orig":"04:02.28 – 04:07.88","cite":"Formula 1","title":"Qualifying Highlights | 2021 British Grand Prix","link":"https://www.youtube.com/watch?v=0m15AccB-O8&t=242s","file":""},{"a":38.92,"b":41.8,"t":"00:38.92 – 00:41.80","type":"影像","desc":"2021 银石周五排位结束后，McGarvey Media 的看台实拍","orig":"00:26.40 – 00:29.28","cite":"McGarvey Media","title":"看台实拍 · 2021 英国站周五排位结束后","link":"https://www.youtube.com/watch?v=cKqMUje-Ddc&t=26s","file":""},{"a":41.8,"b":54.52,"t":"00:41.80 – 00:54.52","type":"影像","desc":"2024 英国站杆位圈，旧维修区直道、Copse、出弯","orig":"00:46.10 – 00:58.82","cite":"Formula 1","title":"George Russell's Pole Lap | 2024 British Grand Prix | Pirelli","link":"https://www.youtube.com/watch?v=06XagbM8J6I&t=46s","file":""},{"a":54.52,"b":62.88,"t":"00:54.52 – 01:02.88","type":"影像","desc":"2024 英国站杆位圈，最后一弯至计时定格","orig":"01:25.96 – 01:34.32","cite":"Formula 1","title":"George Russell's Pole Lap | 2024 British Grand Prix | Pirelli","link":"https://www.youtube.com/watch?v=06XagbM8J6I&t=85s","file":""},{"a":62.88,"b":64.6,"t":"01:02.88 – 01:04.60","type":"影像","desc":"2024 英国站排位，梅赛德斯车库庆祝","orig":"07:20.64 – 07:22.36","cite":"Formula 1","title":"Qualifying Highlights | 2024 British Grand Prix","link":"https://www.youtube.com/watch?v=CQXbkGI-tmQ&t=440s","file":""},{"a":64.6,"b":75.76,"t":"01:04.60 – 01:15.76","type":"影像","desc":"2024 英国站排位，车队无线电与乔治的拳头","orig":"07:26.44 – 07:37.60","cite":"Formula 1","title":"Qualifying Highlights | 2024 British Grand Prix","link":"https://www.youtube.com/watch?v=CQXbkGI-tmQ&t=446s","file":""},{"a":75.76,"b":78.26,"t":"01:15.76 – 01:18.26","type":"影像","desc":"2021 英国站周五排位，车迷举起双手","orig":"00:30.16 – 00:32.66","cite":"McGarvey Media","title":"看台实拍 · 2021 英国站周五排位结束后","link":"https://www.youtube.com/watch?v=cKqMUje-Ddc&t=30s","file":""},{"a":78.26,"b":80.94,"t":"01:18.26 – 01:20.94","type":"影像","desc":"2024 英国站杆位，乔治站上赛车举手","orig":"07:47.82 – 07:50.50","cite":"Formula 1","title":"Qualifying Highlights | 2024 British Grand Prix","link":"https://www.youtube.com/watch?v=CQXbkGI-tmQ&t=467s","file":""},{"a":80.94,"b":85.82,"t":"01:20.94 – 01:25.82","type":"影像","desc":"2024 英国站排位赛后，乔治向看台道谢","orig":"00:16.66 – 00:21.54","cite":"F1 / F1 Buzz","title":"2024 银石 · 排位赛道边采访","link":"https://www.youtube.com/watch?v=wiMyIRS5_vc&t=16s","file":""},{"a":85.82,"b":87.34,"t":"01:25.82 – 01:27.34","type":"影像","desc":"2025 铃鹿，乔治与车迷 Sogo 击掌","orig":"00:50.48 – 00:52.00","cite":"Mercedes-AMG F1","title":"George and Sogo Reunited Again in Japan 🥺","link":"https://www.youtube.com/watch?v=7st8uJxt38I&t=50s","file":""},{"a":87.34,"b":93.42,"t":"01:27.34 – 01:33.42","type":"影像","desc":"2025 铃鹿，张开双臂，一起喊 George","orig":"00:52.00 – 00:58.08","cite":"Mercedes-AMG F1","title":"George and Sogo Reunited Again in Japan 🥺","link":"https://www.youtube.com/watch?v=7st8uJxt38I&t=52s","file":""},{"a":93.42,"b":96,"t":"01:33.42 – 01:36.00","type":"照片","desc":"2025 铃鹿，蹲下来和 Sogo 合影","orig":"","cite":"Mercedes-AMG F1","title":"2025 铃鹿 · George 与 Sogo · 4","link":"https://www.mercedesamgf1.com/news/japanese-gp-recap-mini-george-and-suzuka-history-for-kimi","file":"https://images.ctfassets.net/1fvlg6xqnm65/4uoc6WtgD9oQy6oI19yDxF/3cceccd2b509148390dee45f5134a1b4/Japan-Recap-IMAGE-4.jpg?w=2200&q=93&fm=jpg"},{"a":0.04,"b":10.94,"t":"00:00.04 – 00:10.94","type":"原声","desc":"同弯观众录音，声音先入","orig":"00:19.24 – 00:30.14","cite":"Jade Bennett","title":"2009 英国站发车 · Copse 弯外实拍","link":"https://www.youtube.com/watch?v=JspoRQxEfXE&t=19s","file":""},{"a":10.72,"b":17.84,"t":"00:10.72 – 00:17.84","type":"原声","desc":"少年乔治谈最后一圈的内线超车","orig":"00:03.92 – 00:11.04","cite":"Super One / Everything Cars","title":"少年乔治的赛后采访","link":"https://www.youtube.com/watch?v=BdkbZRuOAks&t=3s","file":""},{"a":33.04,"b":39.14,"t":"00:33.04 – 00:39.14","type":"原声","desc":"英国站排位转播解说","orig":"04:02.00 – 04:08.10","cite":"Formula 1","title":"Qualifying Highlights | 2021 British Grand Prix","link":"https://www.youtube.com/watch?v=0m15AccB-O8&t=242s","file":""},{"a":38.42,"b":42.38,"t":"00:38.42 – 00:42.38","type":"原声","desc":"2021 看台欢呼","orig":"00:25.90 – 00:29.86","cite":"McGarvey Media","title":"看台实拍 · 2021 英国站周五排位结束后","link":"https://www.youtube.com/watch?v=cKqMUje-Ddc&t=25s","file":""},{"a":41.8,"b":54.61,"t":"00:41.80 – 00:54.61","type":"原声","desc":"2024 杆位圈，Copse","orig":"00:46.10 – 00:58.91","cite":"Formula 1","title":"George Russell's Pole Lap | 2024 British Grand Prix | Pirelli","link":"https://www.youtube.com/watch?v=06XagbM8J6I&t=46s","file":""},{"a":54.48,"b":62.84,"t":"00:54.48 – 01:02.84","type":"原声","desc":"2024 杆位圈，冲线","orig":"01:25.92 – 01:34.28","cite":"Formula 1","title":"George Russell's Pole Lap | 2024 British Grand Prix | Pirelli","link":"https://www.youtube.com/watch?v=06XagbM8J6I&t=85s","file":""},{"a":60.04,"b":75.86,"t":"01:00.04 – 01:15.86","type":"原声","desc":"2024 排位解说、工程师与乔治的无线电","orig":"07:21.88 – 07:37.70","cite":"Formula 1","title":"Qualifying Highlights | 2024 British Grand Prix","link":"https://www.youtube.com/watch?v=CQXbkGI-tmQ&t=441s","file":""},{"a":75.64,"b":78.34,"t":"01:15.64 – 01:18.34","type":"原声","desc":"2021 看台举手","orig":"00:30.04 – 00:32.74","cite":"McGarvey Media","title":"看台实拍 · 2021 英国站周五排位结束后","link":"https://www.youtube.com/watch?v=cKqMUje-Ddc&t=30s","file":""},{"a":81.32,"b":85.73,"t":"01:21.32 – 01:25.73","type":"原声","desc":"他向看台道谢","orig":"00:17.04 – 00:21.45","cite":"F1 / F1 Buzz","title":"2024 银石 · 排位赛道边采访","link":"https://www.youtube.com/watch?v=wiMyIRS5_vc&t=17s","file":""},{"a":85.84,"b":93.47,"t":"01:25.84 – 01:33.47","type":"原声","desc":"车队原声，击掌与喊名字","orig":"00:50.50 – 00:58.13","cite":"Mercedes-AMG F1","title":"George and Sogo Reunited Again in Japan 🥺","link":"https://www.youtube.com/watch?v=7st8uJxt38I&t=50s","file":""},{"a":0,"b":96,"t":"00:00.00 – 01:36.00","type":"配乐","desc":"原创配乐，按访谈和现场声调节音量","orig":"","cite":"63","title":"《弯外》 / Outside Copse","link":"Extras/Outside-Copse.m4a","file":""}],"cover":"Index/F01.jpg","thumb":"Index/T01.jpg"},{"cn":"二号弯","en":"Turn Two","location":"SÃO PAULO    /    2022","tag":"第一通电话，你会打给谁？","copy":"那年在圣保罗，冲线才到二号弯，他已经哭了。后来有人问，第一个电话会打给谁。他往前凑了凑，请对方再问一遍。","secret":"发布会上，乔治说那些念头在六十秒里一起涌来。片子留了六十秒给他。最后三秒，去找车头的号码。","moments":[[0,"一个问题"],[4.58,"工程师宣布首胜"],[15.96,"当我冲过终点线"],[21.56,"和爸妈一起去比赛"],[38.12,"他抬起头"],[49.14,"再问一次"],[60,"最后三秒"]],"facts":[["https://www.fia.com/news/f1-2022-sao-paulo-grand-prix-post-race-press-conference-transcript","FIA｜二号弯、房车、全家通话与那六十秒"],["https://www.georgerussell63.com/press/george-claims-maiden-f1-victory-in-brazil","乔治官网｜2022 圣保罗站首胜战报"],["https://www.georgerussell63.com/gallery/formula-1-2022-sao-paulo-grand-prix","乔治官网｜2022 圣保罗周末相册"],["https://www.mercedesamgf1.com/news/sao-paulo-2022-the-day-george-russell-became-an-f1-race-winner","梅赛德斯｜乔治回忆首胜"],["https://www.mercedesamgf1.com/news/everything-you-need-to-know-about-george-russell","梅赛德斯｜为什么是 63 号"],["https://www.georgerussell63.com/about","乔治官网｜卡丁车时期"],["https://www.formula1.com/en/latest/article/russell-says-he-shed-a-tear-after-sealing-his-first-ever-points-for-williams.4UWCveALLJIEVbEGaXP8wr","F1｜2021 匈牙利，首次为威廉姆斯得分"],["https://www.georgerussell63.com/press/george-secures-first-points-with-williams-in-dramatic-hungarian-grand-prix","乔治官网｜匈牙利站战报及相拥的照片"]],"notes":["开头和结尾来自同一段采访，分界在原片 1:55.06。片中真的有两次提问。为了让回答留到最后，中间放进了短片的回忆段落。","“才到二号弯，眼泪就已经涌出来了。”据 FIA 发布会文字节译。掩面的照片、抹泪的镜头摄于赛后。发布会内容用文字单独标明，未给这段话配音。","11 月 13 日的围场采访和车队的捧杯采访是两段记录。后者说到跟父母旅行，房车细节来自发布会文字。卡丁车与车库照片按时期穿插。","2021 年在匈牙利是他第一次为威廉姆斯拿到积分。采访中的家人通话由乔治亲口讲述，他也在 FIA 发布会上说拿到手机后就打了群组视频电话。私人通话没有出现在影片里。","影片时长的设计来自乔治所说的那六十秒，以及哥哥跑卡丁车时的号码 63。"],"music":"《第一通电话》 / The First Call","original":"Extras/First-Call.m4a","poster":"gr22pic-19","position":"50% 5%","tone":"#f6ce8c","id":"02","t":63,"duration":"01:03","file":"Films/02-Turn-Two.mp4","w":1920,"h":1080,"fps":50,"chapters":[[0,"01　第一通电话"],[10.48,"02　二号弯"],[21.56,"03　那些年"],[49.14,"04　他已经打过了"],[60,"05　63"]],"rows":[{"a":0,"b":3,"t":"00:00.00 – 00:03.00","type":"影像","desc":"2022 圣保罗赛后采访，记者提问","orig":"01:52.06 – 01:55.06","cite":"AeroF1","title":"2022 圣保罗 · 赛后围场采访","link":"https://www.youtube.com/watch?v=KlkDeeau9fU&t=112s","file":""},{"a":3,"b":4.58,"t":"00:03.00 – 00:04.58","type":"影像","desc":"2022 圣保罗大奖赛，冲线镜头","orig":"04:09.40 – 04:10.98","cite":"Formula 1","title":"George's First Win, Drama At Red Bull And The Best Team Radio | 2022 Sao Paulo Grand Prix","link":"https://www.youtube.com/watch?v=_L_VWhJmOlM&t=249s","file":""},{"a":4.58,"b":10.48,"t":"00:04.58 – 00:10.48","type":"影像","desc":"2022 圣保罗大奖赛，首次正赛获胜的无线电","orig":"00:20.96 – 00:26.86","cite":"Formula 1","title":"George Russell’s Maiden Win! | 2022 Sao Paulo Grand Prix","link":"https://www.youtube.com/watch?v=J2SCGA4G9eY&t=20s","file":""},{"a":10.48,"b":15.96,"t":"00:10.48 – 00:15.96","type":"照片","desc":"首胜后，乔治坐在围场里，双手掩面。引文来自 FIA 赛后发布会","orig":"","cite":"George Russell","title":"2022 圣保罗周末 · 19","link":"https://www.georgerussell63.com/gallery/formula-1-2022-sao-paulo-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/637189b060a89c4749bdbc39_315548127_722397379250305_2191282152163053444_n.jpg"},{"a":15.96,"b":21.56,"t":"00:15.96 – 00:21.56","type":"影像","desc":"围场赛后采访，回忆冲线时的情绪","orig":"00:02.34 – 00:07.94","cite":"FOM / Guardian Sport","title":"2022 圣保罗 · 赛后采访","link":"https://www.youtube.com/watch?v=bwc6oKGZdYs&t=2s","file":""},{"a":21.56,"b":27.38,"t":"00:21.56 – 00:27.38","type":"影像","desc":"他拿着首胜奖杯，回想跟父母四处参加卡丁车比赛的日子　①","orig":"00:21.56 – 00:27.38","cite":"Mercedes-AMG F1","title":"George Gets Emotional After First F1 Win In São Paulo 🥺","link":"https://www.youtube.com/watch?v=RDGvskRVuiw&t=21s","file":""},{"a":21.56,"b":27.38,"t":"00:21.56 – 00:27.38","type":"照片","desc":"他拿着首胜奖杯，回想跟父母四处参加卡丁车比赛的日子　②","orig":"","cite":"George Russell","title":"乔治的卡丁车年代 · 5","link":"https://www.georgerussell63.com/about","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/5934780bed18325bf4445cfb_12EurPFI6909.JPG"},{"a":27.38,"b":29.94,"t":"00:27.38 – 00:29.94","type":"照片","desc":"车队档案，年轻的乔治在车库里","orig":"","cite":"Mercedes-AMG F1","title":"乔治的成长档案 · 5","link":"https://www.mercedesamgf1.com/news/everything-you-need-to-know-about-george-russell","file":"https://images.ctfassets.net/1fvlg6xqnm65/7jBJ4KcNaMib1VUXuOb2Pm/1ccf9a08db29be30fbeee9c8762447b6/GR-EYNTK-IMAGE-3.jpg?w=2200&q=93&fm=jpg"},{"a":29.94,"b":33.3,"t":"00:29.94 – 00:33.30","type":"影像","desc":"2021 匈牙利站，首次为威廉姆斯拿分后的采访与相拥　①","orig":"00:33.98 – 00:37.34","cite":"M4 Sport / Bence Sudar","title":"2021 匈牙利 · 赛后采访","link":"https://www.youtube.com/watch?v=0xmB4Uipatc&t=33s","file":""},{"a":29.94,"b":33.3,"t":"00:29.94 – 00:33.30","type":"照片","desc":"2021 匈牙利站，首次为威廉姆斯拿分后的采访与相拥　②","orig":"","cite":"George Russell","title":"2021 匈牙利赛后 · 7","link":"https://www.georgerussell63.com/press/george-secures-first-points-with-williams-in-dramatic-hungarian-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/6107233d4b473a5d03c20418_0000049876_HiRes_0QYMQ2O0O0D5340Z7D5KW0A54KXT.jpg"},{"a":33.3,"b":34.84,"t":"00:33.30 – 00:34.84","type":"照片","desc":"2022 圣保罗站，梅赛德斯座舱里的乔治","orig":"","cite":"George Russell","title":"2022 圣保罗周末 · 04","link":"https://www.georgerussell63.com/gallery/formula-1-2022-sao-paulo-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/637187f039109bddf712dcf2_1019423752-LAT-20221112-GP2221_170454_R3I8047.jpg"},{"a":34.84,"b":38.12,"t":"00:34.84 – 00:38.12","type":"影像","desc":"首胜后，乔治蹲下来，再与汉密尔顿相拥","orig":"00:50.44 – 00:53.72","cite":"Formula 1","title":"George Russell’s Maiden Win! | 2022 Sao Paulo Grand Prix","link":"https://www.youtube.com/watch?v=J2SCGA4G9eY&t=50s","file":""},{"a":38.12,"b":41.24,"t":"00:38.12 – 00:41.24","type":"影像","desc":"圣保罗站，乔治抹去泪水","orig":"00:53.94 – 00:57.06","cite":"Formula 1","title":"George Russell’s Maiden Win! | 2022 Sao Paulo Grand Prix","link":"https://www.youtube.com/watch?v=J2SCGA4G9eY&t=53s","file":""},{"a":41.24,"b":45.96,"t":"00:41.24 – 00:45.96","type":"影像","desc":"首胜后的车队采访与赛后拥抱　①","orig":"00:41.24 – 00:45.96","cite":"Mercedes-AMG F1","title":"George Gets Emotional After First F1 Win In São Paulo 🥺","link":"https://www.youtube.com/watch?v=RDGvskRVuiw&t=41s","file":""},{"a":41.24,"b":45.96,"t":"00:41.24 – 00:45.96","type":"照片","desc":"首胜后的车队采访与赛后拥抱　②","orig":"","cite":"George Russell","title":"2022 圣保罗周末 · 18","link":"https://www.georgerussell63.com/gallery/formula-1-2022-sao-paulo-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/637187ef25366f5096ede363_1019425386-LAT-20221113-GP2221_164516_ONZ7538.jpg"},{"a":45.96,"b":49.14,"t":"00:45.96 – 00:49.14","type":"影像","desc":"举起奖杯。六十秒的说法来自 FIA 赛后发布会","orig":"00:59.82 – 01:03.00","cite":"Formula 1","title":"George Russell’s Maiden Win! | 2022 Sao Paulo Grand Prix","link":"https://www.youtube.com/watch?v=J2SCGA4G9eY&t=59s","file":""},{"a":49.14,"b":60,"t":"00:49.14 – 01:00.00","type":"影像","desc":"回到开场的那段采访。记者又问了一遍，乔治笑着回答","orig":"01:55.06 – 02:05.92","cite":"AeroF1","title":"2022 圣保罗 · 赛后围场采访","link":"https://www.youtube.com/watch?v=KlkDeeau9fU&t=115s","file":""},{"a":60,"b":63,"t":"01:00.00 – 01:03.00","type":"照片","desc":"圣保罗站，车头的 63。这个号码来自乔治的哥哥","orig":"","cite":"George Russell","title":"2022 圣保罗周末 · 14","link":"https://www.georgerussell63.com/gallery/formula-1-2022-sao-paulo-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/637187f0a8142868d8ab9864_M346344.jpg"},{"a":0.02,"b":3,"t":"00:00.02 – 00:03.00","type":"原声","desc":"围场采访，第一次提问","orig":"01:52.08 – 01:55.06","cite":"AeroF1","title":"2022 圣保罗 · 赛后围场采访","link":"https://www.youtube.com/watch?v=KlkDeeau9fU&t=112s","file":""},{"a":4.58,"b":10.48,"t":"00:04.58 – 00:10.48","type":"原声","desc":"工程师宣布首胜与车手欢呼","orig":"00:20.96 – 00:26.86","cite":"Formula 1","title":"George Russell’s Maiden Win! | 2022 Sao Paulo Grand Prix","link":"https://www.youtube.com/watch?v=J2SCGA4G9eY&t=20s","file":""},{"a":15.96,"b":21.56,"t":"00:15.96 – 00:21.56","type":"原声","desc":"冲线时的感受","orig":"00:02.34 – 00:07.94","cite":"FOM / Guardian Sport","title":"2022 圣保罗 · 赛后采访","link":"https://www.youtube.com/watch?v=bwc6oKGZdYs&t=2s","file":""},{"a":21.56,"b":45.36,"t":"00:21.56 – 00:45.36","type":"原声","desc":"车队原声，乔治回忆父母、威廉姆斯、梅赛德斯","orig":"00:21.56 – 00:45.36","cite":"Mercedes-AMG F1","title":"George Gets Emotional After First F1 Win In São Paulo 🥺","link":"https://www.youtube.com/watch?v=RDGvskRVuiw&t=21s","file":""},{"a":49.14,"b":60,"t":"00:49.14 – 01:00.00","type":"原声","desc":"同一段采访，记者重复提问，乔治的回答","orig":"01:55.06 – 02:05.92","cite":"AeroF1","title":"2022 圣保罗 · 赛后围场采访","link":"https://www.youtube.com/watch?v=KlkDeeau9fU&t=115s","file":""},{"a":0,"b":63,"t":"00:00.00 – 01:03.00","type":"配乐","desc":"原创配乐，按访谈和现场声调节音量","orig":"","cite":"63","title":"《第一通电话》 / The First Call","link":"Extras/First-Call.m4a","file":""}],"cover":"Index/F02.jpg","thumb":"Index/F02.jpg"},{"cn":"他听了一星期的歌","en":"Gold Dust","location":"KARTING    /    A SIDE + B SIDE","tag":"时间都去哪儿了？","copy":"工程师马库斯一问，记忆就回到了卡丁车场。A 面是抱着头盔、奖杯和花束的男孩。B 面从墨尔本的墨镜开始，最后，乔治把奖杯递到了镜头前。","secret":"戴上耳机，等到 21 秒左右。两版《Gold Dust》在同一拍交接。最后一张照片翻回圣保罗，再听听乔治对着镜头说了哪个词。","moments":[[0,"马库斯的一句提问"],[4.06,"A 面 · 那一周的歌"],[12.18,"三个熟面孔"],[16.26,"索契和阿布扎比，两次举手"],[21.68,"B 面 · 乔治的第一场 F1"],[32.54,"从斯皮尔伯格到银石"],[44.48,"把封套的正反两面放在一起"]],"facts":[["https://www.mercedesamgf1.com/news/watch-george-looks-back-on-his-first-150-f1-grands-prix","梅赛德斯｜乔治与马库斯回顾 150 场大奖赛"],["https://www.formula1.com/en/latest/article/f1-tracks-check-out-the-tunes-that-get-george-russell-through-winter.4QnPsEgvCoz4QREikOkxpn","F1 Tracks｜乔治亲自选的歌"],["https://formulascout.com/when-leclerc-russell-and-albon-stood-out-in-f3/63527","Formula Scout｜2011 年的卡丁车队友与后来的 F3 同场"],["https://www.mercedesamgf1.com/news/everything-you-need-to-know-about-george-russell","梅赛德斯｜少年时期的奖杯和花束"],["https://www.georgerussell63.com/gallery/fia-formula-2-silverstone","乔治官网｜2018 银石，乔治与兰多"],["https://www.georgerussell63.com/press/russell-crowned-fia-formula-2-champion-with-victory","乔治官网｜2018 阿布扎比，F2 年度冠军"],["https://www.georgerussell63.com/gallery/formula-1-2019-australian-grand-prix","乔治官网｜墨尔本 F1 首秀"],["https://www.georgerussell63.com/press/george-comes-close-to-sakhir-gp-win-scores-first-f1-points","乔治官网｜2020 萨基尔，首次代表梅赛德斯出赛"],["https://www.georgerussell63.com/press/george-takes-p2-and-first-f1-podium-at-spa","乔治官网｜2021 斯帕，首个 F1 领奖台"],["https://www.georgerussell63.com/press/george-claims-maiden-f1-victory-in-brazil","乔治官网｜2022 圣保罗，冲刺赛和大奖赛双胜"],["https://www.mercedesamgf1.com/news/sao-paulo-2022-the-day-george-russell-became-an-f1-race-winner","梅赛德斯｜圣保罗首胜后的笑容"],["https://www.formula1.com/en/latest/article/russell-claims-surprise-win-in-austria-after-verstappen-and-norris.2Kmxvn4a42JYDFhvklagYk","F1｜2024 奥地利站夺冠"],["https://www.mercedesamgf1.com/news/its-more-than-just-a-race-what-the-british-grand-prix-means-to-george","梅赛德斯｜在银石和看台一起自拍"],["https://www.formula1.com/en/latest/article/russell-storms-to-victory-in-singapore-as-mclaren-seal-teams-championship.7cMITGtnc9fdxEaukmGVvI","F1｜2025 新加坡站夺冠"],["https://music.apple.com/gb/album/gold-dust/1528760318?i=1528760320&uo=4","Apple Music｜DJ Fresh，2008 年版"],["https://music.apple.com/gb/album/gold-dust-radio-edit/1527298278?i=1527298280","Apple Music｜2010 年 Radio Edit"]],"notes":["开头是乔治和比赛工程师马库斯·达德利的对谈。两个人正在回顾乔治的 F1 生涯。选歌故事取自另一篇 F1 Tracks 文字访谈。","乔治亲口回忆的年份是 2011。Formula Scout 也记载他在这一年拿到欧洲卡丁车冠军。车队和车手的个别生涯简介写的年份不尽相同。影片按本人选歌时的讲法转述。","怀抱奖杯的少年照片只标卡丁车时期。后面的三人合影是 F3 资料照，车队旧影也另作标注。两者都没有用来指认他听这首歌的那场比赛。","乔治只说过曲名和作者。A 面选 2008 年《Gold Dust》，B 面选 2010 年 Radio Edit。这是给影集配的两个版本，无法据此确定他当年听的版本。剪辑表中的录音入点从每条公开试听的开头计算。","2024 年英国站采访和车队发布的看台合影按动作并置。收尾时从新加坡回到车队的回顾影像，最后又翻回 2022 年首胜。对着镜头举奖杯的原声来自圣保罗。"],"music":"DJ Fresh  /  Gold Dust","extras":[["Book/Gold-Dust.html","翻唱片封套"],["Book/Gold-Dust.pdf","打印双面封套"]],"poster":"t_ma_4","position":"50% 7%","thumbpos":"50% 12%","tone":"#ffcc5d","lang":"原曲节选 · 中文字幕","id":"03","t":51,"duration":"00:51","file":"Films/03-Gold-Dust.mp4","w":1920,"h":1080,"fps":50,"chapters":[[0,"01　时间都去哪儿了"],[4.06,"02　A 面　他听了一星期的歌"],[21.68,"03　B 面　从墨尔本开始"],[32.54,"04　他一笑，看台也笑"],[44.48,"05　对着镜头说的那一个词"]],"rows":[{"a":0,"b":4.06,"t":"00:00.00 – 00:04.06","type":"影像","desc":"2025 车队对谈，马库斯和乔治回看他在 F1 的这些年","orig":"00:17.48 – 00:21.54","cite":"Mercedes-AMG F1","title":"George Looks Back on 150 F1 Grand Prix Starts! 💙","link":"https://www.youtube.com/watch?v=YqA7_H3kcj8&t=17s","file":""},{"a":4.06,"b":10.82,"t":"00:04.06 – 00:10.82","type":"照片","desc":"少年乔治手捧奖杯和花束。选歌故事据 F1 Tracks 访谈，照片只标时期","orig":"","cite":"Mercedes-AMG F1","title":"乔治的成长档案 · 4","link":"https://www.mercedesamgf1.com/news/everything-you-need-to-know-about-george-russell","file":"https://images.ctfassets.net/1fvlg6xqnm65/2TZkkBW1nHDtF0Z1x5eM8l/dd1b2771856b9814fae0efef4d056bcf/GR-EYNTK-IMAGE-2.jpg?w=2200&q=93&fm=jpg"},{"a":10.82,"b":12.18,"t":"00:10.82 – 00:12.18","type":"影像","desc":"卡丁车时期，少年采访与头盔里的眼睛　①","orig":"00:01.64 – 00:03.00","cite":"Super One / Everything Cars","title":"少年乔治的赛后采访","link":"https://www.youtube.com/watch?v=BdkbZRuOAks&t=1s","file":""},{"a":10.82,"b":12.18,"t":"00:10.82 – 00:12.18","type":"照片","desc":"卡丁车时期，少年采访与头盔里的眼睛　②","orig":"","cite":"George Russell","title":"乔治的卡丁车年代 · 6","link":"https://www.georgerussell63.com/about","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/59124bc4c7704131daadf3d3_George%20Russell_1481.jpg"},{"a":12.18,"b":13.54,"t":"00:12.18 – 00:13.54","type":"影像","desc":"车队旧影和 F3 时期合影，右图从左至右为乔治、夏尔、亚历克斯　①","orig":"00:13.90 – 00:15.26","cite":"Mercedes-AMG F1","title":"George Russell then vs now #MercedesF1 #GeorgeRussell #f1","link":"https://www.youtube.com/watch?v=wMPwsnQsd_U&t=13s","file":""},{"a":12.18,"b":13.54,"t":"00:12.18 – 00:13.54","type":"照片","desc":"车队旧影和 F3 时期合影，右图从左至右为乔治、夏尔、亚历克斯　②","orig":"","cite":"Formula Scout","title":"乔治、夏尔和亚历克斯的 F3 时期 · 资料图","link":"https://formulascout.com/when-leclerc-russell-and-albon-stood-out-in-f3/63527","file":"https://formulascout.com/wp-content/uploads/2020/06/ruslecalb.jpg"},{"a":13.54,"b":14.9,"t":"00:13.54 – 00:14.90","type":"照片","desc":"2018 银石，兰多·诺里斯和乔治·拉塞尔","orig":"","cite":"George Russell","title":"2018 银石周末 · 09","link":"https://www.georgerussell63.com/gallery/fia-formula-2-silverstone","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/5b41ed25e9023e5582efbaae_George%20Russell%20FIA%20F2%20Silverstone%2044.jpg"},{"a":14.9,"b":15.58,"t":"00:14.90 – 00:15.58","type":"照片","desc":"2018 银石，手臂交叠的赛道肖像","orig":"","cite":"George Russell","title":"2018 银石周末 · 14","link":"https://www.georgerussell63.com/gallery/fia-formula-2-silverstone","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/5b3f93f12c6f58b9d5db92f2_George%20Russell%20FIA%20F2%20Silverstone%2016.jpg"},{"a":15.58,"b":16.26,"t":"00:15.58 – 00:16.26","type":"照片","desc":"2018 银石，ART 座舱里的头盔","orig":"","cite":"George Russell","title":"2018 银石周末 · 17","link":"https://www.georgerussell63.com/gallery/fia-formula-2-silverstone","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/5b3f940daa13a103c78372c9_George%20Russell%20FIA%20F2%20Silverstone%201.jpg"},{"a":16.26,"b":17.28,"t":"00:16.26 – 00:17.28","type":"影像","desc":"2018 F2，索契夺冠后，乔治举起双手","orig":"02:38.06 – 02:39.08","cite":"Formula 1","title":"George Russell's Path to Glory | 2018 FIA Formula 2 Championship","link":"https://www.youtube.com/watch?v=v-JrFx0dly8&t=158s","file":""},{"a":17.28,"b":18.96,"t":"00:17.28 – 00:18.96","type":"影像","desc":"2018 F2，乔治抬眼微笑","orig":"02:44.88 – 02:46.56","cite":"Formula 1","title":"George Russell's Path to Glory | 2018 FIA Formula 2 Championship","link":"https://www.youtube.com/watch?v=v-JrFx0dly8&t=164s","file":""},{"a":18.96,"b":19.64,"t":"00:18.96 – 00:19.64","type":"影像","desc":"2018 阿布扎比，在车上举起双臂","orig":"02:57.40 – 02:58.08","cite":"Formula 1","title":"George Russell's Path to Glory | 2018 FIA Formula 2 Championship","link":"https://www.youtube.com/watch?v=v-JrFx0dly8&t=177s","file":""},{"a":19.64,"b":20.32,"t":"00:19.64 – 00:20.32","type":"影像","desc":"2018 阿布扎比，扑向车队","orig":"02:59.30 – 02:59.98","cite":"Formula 1","title":"George Russell's Path to Glory | 2018 FIA Formula 2 Championship","link":"https://www.youtube.com/watch?v=v-JrFx0dly8&t=179s","file":""},{"a":20.32,"b":21.68,"t":"00:20.32 – 00:21.68","type":"影像","desc":"2018 阿布扎比，F2 年度冠军举杯","orig":"03:04.76 – 03:06.12","cite":"Formula 1","title":"George Russell's Path to Glory | 2018 FIA Formula 2 Championship","link":"https://www.youtube.com/watch?v=v-JrFx0dly8&t=184s","file":""},{"a":21.68,"b":24.56,"t":"00:21.68 – 00:24.56","type":"影像","desc":"2019 墨尔本 F1 首秀，车队回顾所用的威廉姆斯时期肖像","orig":"00:38.80 – 00:41.68","cite":"Mercedes-AMG F1","title":"George Looks Back on 150 F1 Grand Prix Starts! 💙","link":"https://www.youtube.com/watch?v=YqA7_H3kcj8&t=38s","file":""},{"a":24.56,"b":27.1,"t":"00:24.56 – 00:27.10","type":"影像","desc":"2020 萨基尔，首次代表梅赛德斯出赛，发车后抢到领先","orig":"02:44.04 – 02:46.58","cite":"Mercedes-AMG F1","title":"George Looks Back on 150 F1 Grand Prix Starts! 💙","link":"https://www.youtube.com/watch?v=YqA7_H3kcj8&t=164s","file":""},{"a":27.1,"b":28.46,"t":"00:27.10 – 00:28.46","type":"影像","desc":"2021 斯帕，排位画面中水雾里的威廉姆斯","orig":"00:22.44 – 00:23.80","cite":"Formula 1","title":"2021 Belgian GP Qualifying: Jubilant Williams celebrate Russell’s ’stonking’ P2","link":"https://www.formula1.com/en/latest/article/russell-promises-to-go-for-it-on-race-day-after-clinching-sensational-p2-in.5l1O8FFvqg2040GXtJ38pd","file":""},{"a":28.46,"b":29.48,"t":"00:28.46 – 00:29.48","type":"照片","desc":"2021 斯帕，第一次站上 F1 领奖台","orig":"","cite":"George Russell","title":"2021 斯帕周末 · 21","link":"https://www.georgerussell63.com/gallery/formula-1-2021-belgian-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/612bfcd4a65ebfd17ba76fd5_0000050581_HiRes_0EJQQ690SIR3B40OEX3PC00ZO29T.jpg"},{"a":29.48,"b":30.5,"t":"00:29.48 – 00:30.50","type":"照片","desc":"2022 圣保罗，冲刺赛夺冠后","orig":"","cite":"George Russell","title":"2022 圣保罗周末 · 11","link":"https://www.georgerussell63.com/gallery/formula-1-2022-sao-paulo-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/637187ef9e4b671a6fca7114_1019424573-LAT-20221112-GP2221_221144SNE50724.jpg"},{"a":30.5,"b":31.18,"t":"00:30.50 – 00:31.18","type":"影像","desc":"2022 圣保罗，首胜冲线时的烟花","orig":"03:24.30 – 03:24.98","cite":"Formula 1","title":"George Russell: Greatest Team Radio Moments","link":"https://www.youtube.com/watch?v=2bby2m7jbTo&t=204s","file":""},{"a":31.18,"b":32.54,"t":"00:31.18 – 00:32.54","type":"照片","desc":"2022 圣保罗，首次赢下 F1 大奖赛","orig":"","cite":"George Russell","title":"2022 圣保罗周末 · 22","link":"https://www.georgerussell63.com/gallery/formula-1-2022-sao-paulo-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/637188952c89f7ebd1b81dc8_1019425384-LAT-20221113-GP2221_165652_ONY9713.jpg"},{"a":32.54,"b":33.9,"t":"00:32.54 – 00:33.90","type":"影像","desc":"2024 奥地利，站在赛车上庆祝　①","orig":"11:16.86 – 11:18.22","cite":"Mercedes-AMG F1","title":"George Looks Back on 150 F1 Grand Prix Starts! 💙","link":"https://www.youtube.com/watch?v=YqA7_H3kcj8&t=676s","file":""},{"a":32.54,"b":33.9,"t":"00:32.54 – 00:33.90","type":"照片","desc":"2024 奥地利，站在赛车上庆祝　②","orig":"","cite":"George Russell","title":"2024 奥地利周末 · 00","link":"https://www.georgerussell63.com/gallery/formula-1-2024-austrian-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/6681a58dd55edcd9ea89ca4d_George%20Austria%201.jpg"},{"a":33.9,"b":35.24,"t":"00:33.90 – 00:35.24","type":"影像","desc":"2024 奥地利，领奖台香槟庆祝","orig":"07:41.60 – 07:42.94","cite":"Formula 1","title":"Race Highlights: 2024 Austrian Grand Prix","link":"https://www.formula1.com/en/latest/article/highlights-watch-the-action-from-austria-as-russell-snatches-victory-after.4yJqoexFfEaqSXaCIMADu4","file":""},{"a":35.24,"b":37.96,"t":"00:35.24 – 00:37.96","type":"影像","desc":"左为 2024 银石主场杆位采访，右为车队发布的英国站与车迷合影的照片　①","orig":"00:04.32 – 00:07.04","cite":"F1 / F1 Buzz","title":"2024 银石 · 排位赛道边采访","link":"https://www.youtube.com/watch?v=wiMyIRS5_vc&t=4s","file":""},{"a":35.24,"b":37.96,"t":"00:35.24 – 00:37.96","type":"照片","desc":"左为 2024 银石主场杆位采访，右为车队发布的英国站与车迷合影的照片　②","orig":"","cite":"Mercedes-AMG F1","title":"英国站与车迷 · 7","link":"https://www.mercedesamgf1.com/news/its-more-than-just-a-race-what-the-british-grand-prix-means-to-george","file":"https://images.ctfassets.net/1fvlg6xqnm65/16FnApCEqNRZgy5KUlJ8NO/7ffc7e3bd2498b6249947f0a28617d3f/GR-British-GP-Web-4.jpg?w=2200&q=93&fm=jpg"},{"a":37.96,"b":40.66,"t":"00:37.96 – 00:40.66","type":"影像","desc":"2025 新加坡，走向夜色中的看台，举拳庆祝","orig":"07:36.18 – 07:38.88","cite":"Formula 1","title":"Race Highlights: 2025 Singapore Grand Prix","link":"https://www.formula1.com/en/latest/article/highlights-relive-russells-singapore-gp-victory-as-mclaren-clinch-teams.14hQGs9PmCdD9KtYARgyy2","file":""},{"a":40.66,"b":42.02,"t":"00:40.66 – 00:42.02","type":"影像","desc":"2025 新加坡，手指向看台","orig":"16:57.60 – 16:58.96","cite":"Mercedes-AMG F1","title":"George Looks Back on 150 F1 Grand Prix Starts! 💙","link":"https://www.youtube.com/watch?v=YqA7_H3kcj8&t=1017s","file":""},{"a":42.02,"b":43.38,"t":"00:42.02 – 00:43.38","type":"影像","desc":"2025 新加坡，颁奖台上的香槟雨","orig":"07:44.69 – 07:46.05","cite":"Formula 1","title":"Race Highlights: 2025 Singapore Grand Prix","link":"https://www.formula1.com/en/latest/article/highlights-relive-russells-singapore-gp-victory-as-mclaren-clinch-teams.14hQGs9PmCdD9KtYARgyy2","file":""},{"a":43.38,"b":44.48,"t":"00:43.38 – 00:44.48","type":"影像","desc":"车队回顾中的庆祝照片，马库斯和乔治","orig":"17:39.16 – 17:40.26","cite":"Mercedes-AMG F1","title":"George Looks Back on 150 F1 Grand Prix Starts! 💙","link":"https://www.youtube.com/watch?v=YqA7_H3kcj8&t=1059s","file":""},{"a":44.48,"b":46.08,"t":"00:44.48 – 00:46.08","type":"照片","desc":"A / B 封套全貌，卡丁车旧照和 2022 圣保罗首胜照片　①","orig":"","cite":"Mercedes-AMG F1","title":"乔治的成长档案 · 4","link":"https://www.mercedesamgf1.com/news/everything-you-need-to-know-about-george-russell","file":"https://images.ctfassets.net/1fvlg6xqnm65/2TZkkBW1nHDtF0Z1x5eM8l/dd1b2771856b9814fae0efef4d056bcf/GR-EYNTK-IMAGE-2.jpg?w=2200&q=93&fm=jpg"},{"a":44.48,"b":46.08,"t":"00:44.48 – 00:46.08","type":"照片","desc":"A / B 封套全貌，卡丁车旧照和 2022 圣保罗首胜照片　②","orig":"","cite":"Mercedes-AMG F1","title":"2022 圣保罗首胜回访 · 7","link":"https://www.mercedesamgf1.com/news/sao-paulo-2022-the-day-george-russell-became-an-f1-race-winner","file":"https://images.ctfassets.net/1fvlg6xqnm65/6jaIVdXzW4hNoc7yga52gu/10a147a8cca2e3e49fd44b9d31b3b8eb/GR-Brazil-Lookback-IMAGE-4.jpg?w=2200&q=93&fm=jpg"},{"a":46.08,"b":51,"t":"00:46.08 – 00:51.00","type":"照片","desc":"卡丁车时期与 2022 圣保罗首胜，乔治把奖杯举到镜头前　①","orig":"","cite":"Mercedes-AMG F1","title":"乔治的成长档案 · 4","link":"https://www.mercedesamgf1.com/news/everything-you-need-to-know-about-george-russell","file":"https://images.ctfassets.net/1fvlg6xqnm65/2TZkkBW1nHDtF0Z1x5eM8l/dd1b2771856b9814fae0efef4d056bcf/GR-EYNTK-IMAGE-2.jpg?w=2200&q=93&fm=jpg"},{"a":46.08,"b":51,"t":"00:46.08 – 00:51.00","type":"影像","desc":"卡丁车时期与 2022 圣保罗首胜，乔治把奖杯举到镜头前　②","orig":"00:47.27 – 00:52.19","cite":"Mercedes-AMG F1","title":"George Gets Emotional After First F1 Win In São Paulo 🥺","link":"https://www.youtube.com/watch?v=RDGvskRVuiw&t=47s","file":""},{"a":0,"b":4.06,"t":"00:00.00 – 00:04.06","type":"原声","desc":"马库斯·达德利和乔治的对话","orig":"00:17.48 – 00:21.54","cite":"Mercedes-AMG F1","title":"George Looks Back on 150 F1 Grand Prix Starts! 💙","link":"https://www.youtube.com/watch?v=YqA7_H3kcj8&t=17s","file":""},{"a":46.08,"b":51,"t":"00:46.08 – 00:51.00","type":"原声","desc":"车队首胜短片尾声，乔治说出 Winner 并对着镜头笑","orig":"00:47.27 – 00:52.19","cite":"Mercedes-AMG F1","title":"George Gets Emotional After First F1 Win In São Paulo 🥺","link":"https://www.youtube.com/watch?v=RDGvskRVuiw&t=47s","file":""},{"a":1.3,"b":21.78,"t":"00:01.30 – 00:21.78","type":"录音","desc":"DJ Fresh · Gold Dust，2008 年发行的录音。时间从 Apple Music 试听片段起算","orig":"00:00.95 – 00:21.43","cite":"DJ Fresh · Apple Music","title":"Gold Dust (2008)","link":"https://music.apple.com/gb/album/gold-dust/1528760318?i=1528760320&uo=4","file":""},{"a":21.61,"b":48.56,"t":"00:21.61 – 00:48.56","type":"录音","desc":"DJ Fresh · Gold Dust (Radio Edit)，2010 年发行。时间从 Apple Music 试听片段起算","orig":"00:01.25 – 00:28.20","cite":"DJ Fresh · Apple Music","title":"Gold Dust (Radio Edit) (2010)","link":"https://music.apple.com/gb/album/gold-dust-radio-edit/1527298278?i=1527298280&uo=4","file":""}],"cover":"Index/Kart.jpg","thumb":"Index/Kart.jpg"},{"cn":"这一圈，先别放歌","en":"Mr Saturday","location":"FIVE QUALIFYING LAPS    /    2021 – 2025","tag":"听，天黑了。","copy":"五场排位，五段车载。斯帕的雨水，布达佩斯的最后一弯。等他在银石把方向盘扶正，下一次升挡，天就黑了。","secret":"戴上耳机。24 秒多，银石切到拉斯维加斯。再过十二秒，盯住右前轮旁边的墙。它一换颜色，你已经到了新加坡。","moments":[[0,"斯帕 · 雨里的第二名"],[8.28,"布达佩斯 · 生涯首杆"],[16.44,"银石 · 再过一次 Copse"],[24.54,"拉斯维加斯 · 灯全亮了"],[36.38,"新加坡 · 沿右边的墙"]],"facts":[["https://www.formula1.com/en/latest/article/watch-on-board-for-george-russells-stunning-p2-lap-in-belgian-gp-qualifying.2CAHivllBzzPZn0KQPDyXs","F1｜2021 比利时站车载"],["https://www.formula1.com/en/results/2021/races/1074/belgium/qualifying","F1｜斯帕 Q3 成绩"],["https://www.formula1.com/en/latest/article/onboard-ride-with-russell-as-he-claims-his-maiden-pole-position-in-budapest.6AfvBzj87NuKD4GAXgj0gJ","F1｜2022 匈牙利站车载"],["https://www.formula1.com/en/results/2022/races/1117/hungary/qualifying","F1｜布达佩斯 Q3 成绩"],["https://www.formula1.com/en/latest/article/watch-ride-onboard-with-russell-for-his-storming-home-pole-lap-around.3NSLOlDsowUXeGp1g2Y9F0","F1｜2024 英国站车载"],["https://www.formula1.com/en/results/2024/races/1240/great-britain/qualifying","F1｜银石 Q3 成绩"],["https://www.formula1.com/en/latest/article/watch-ride-onboard-with-russell-for-his-magnificent-pole-position-lap-in-las.3eOK5TFuUKF8GDiOv7n2QB","F1｜2024 拉斯维加斯站车载"],["https://www.formula1.com/en/results/2024/races/1250/las-vegas/qualifying","F1｜拉斯维加斯 Q3 成绩"],["https://www.formula1.com/en/racing/2024/las-vegas","F1｜拉斯维加斯比赛日程"],["https://www.formula1.com/en/latest/article/watch-ride-onboard-as-russell-surges-to-first-singapore-pole-position.2VNI8wSvjcFHAfpaGoZaPY","F1｜2025 新加坡站车载"],["https://www.formula1.com/en/results/2025/races/1270/singapore/qualifying","F1｜新加坡 Q3 成绩"],["https://www.georgerussell63.com/gallery/formula-1-2024-las-vegas-grand-prix","乔治官网｜拉斯维加斯站相册"]],"notes":["五段原速车载，四次直接切换。前一台是威廉姆斯，后四台是梅赛德斯。片名里的“一圈”是剪辑的想法，有趣的是，英文片名叫 Mr Saturday，拉斯维加斯站排位赛却是在当地时间 11 月 22 日星期五夜里举行的。","右下角五条横线标出站序，随后显示这一站的 Q3 最终名次和完整单圈用时。左下是 F1 转播原有的计时，其中也会显示单独一段的用时。","声音来自每一站的同一台车载。转场处交叠 56 至 88 毫秒，做了音量平衡和低频清理。没有加配乐，也没有用其他引擎音效。","斯帕的原始转播为每秒 25 帧，输出时每帧显示两次。五场转播的机位和画质各不相同。拉斯维加斯和新加坡用右侧护墙的位置对齐。"],"music":"五段车载同期声","poster":"lv24pic-06","position":"50% 91%","thumbpos":"50% 93%","tone":"#9feef3","lang":"车载原声 · 无配乐","id":"04","t":45.0,"duration":"00:45","file":"Films/04-Mr-Saturday.mp4","w":1920,"h":1080,"fps":50,"chapters":[[0,"01　2021 · 斯帕"],[8.28,"02　2022 · 布达佩斯"],[16.44,"03　2024 · 银石"],[24.54,"04　2024 · 拉斯维加斯"],[36.38,"05　2025 · 新加坡"]],"rows":[{"a":0,"b":8.28,"t":"00:00.00 – 00:08.28","type":"影像","desc":"2021 斯帕｜雨中的威廉姆斯，驶过 Eau Rouge 和 Raidillon","orig":"00:20.28 – 00:28.56","cite":"Formula 1","title":"2021 Belgian GP Qualifying: Onboard for George Russell’s brilliant P2 lap","link":"https://www.formula1.com/en/latest/article/watch-on-board-for-george-russells-stunning-p2-lap-in-belgian-gp-qualifying.2CAHivllBzzPZn0KQPDyXs","file":""},{"a":8.28,"b":16.44,"t":"00:08.28 – 00:16.44","type":"影像","desc":"2022 布达佩斯｜生涯第一根 F1 杆位，驶出最后一弯，冲线","orig":"01:15.06 – 01:23.22","cite":"Formula 1","title":"ONBOARD: George Russell's 2022 Pirelli Pole Position Award lap at the Hungarian Grand Prix","link":"https://www.formula1.com/en/latest/article/onboard-ride-with-russell-as-he-claims-his-maiden-pole-position-in-budapest.6AfvBzj87NuKD4GAXgj0gJ","file":""},{"a":16.44,"b":24.54,"t":"00:16.44 – 00:24.54","type":"影像","desc":"2024 银石｜从旧维修区直道进 Copse，再看一眼左边的看台","orig":"00:47.58 – 00:55.68","cite":"Formula 1","title":"George Russell's Pole Lap | 2024 British Grand Prix | Pirelli","link":"https://www.youtube.com/watch?v=06XagbM8J6I&t=47s","file":""},{"a":24.54,"b":36.38,"t":"00:24.54 – 00:36.38","type":"影像","desc":"2024 拉斯维加斯｜日光切入霓虹，沿红墙加速","orig":"00:33.08 – 00:44.92","cite":"Formula 1","title":"ONBOARD: George Russell’s 2024 Pirelli Pole Position Award lap at the Las Vegas Grand Prix","link":"https://www.formula1.com/en/latest/article/watch-ride-onboard-with-russell-for-his-magnificent-pole-position-lap-in-las.3eOK5TFuUKF8GDiOv7n2QB","file":""},{"a":36.38,"b":45.0,"t":"00:36.38 – 00:45.00","type":"影像","desc":"2025 新加坡｜滨海湾，贴墙驶过最后几个弯，冲线","orig":"01:25.44 – 01:34.06","cite":"Formula 1","title":"ONBOARD: George Russell’s 2025 Pirelli Pole Position Award lap at the Singapore Grand Prix","link":"https://www.formula1.com/en/latest/article/watch-ride-onboard-as-russell-surges-to-first-singapore-pole-position.2VNI8wSvjcFHAfpaGoZaPY","file":""},{"a":0,"b":8.314,"t":"00:00.00 – 00:08.31","type":"原声","desc":"2021 斯帕｜F1 车载同期声","orig":"00:20.28 – 00:28.59","cite":"Formula 1","title":"2021 Belgian GP Qualifying: Onboard for George Russell’s brilliant P2 lap","link":"https://www.formula1.com/en/latest/article/watch-on-board-for-george-russells-stunning-p2-lap-in-belgian-gp-qualifying.2CAHivllBzzPZn0KQPDyXs","file":""},{"a":8.246,"b":16.484,"t":"00:08.25 – 00:16.48","type":"原声","desc":"2022 布达佩斯｜F1 车载同期声","orig":"01:15.03 – 01:23.26","cite":"Formula 1","title":"ONBOARD: George Russell's 2022 Pirelli Pole Position Award lap at the Hungarian Grand Prix","link":"https://www.formula1.com/en/latest/article/onboard-ride-with-russell-as-he-claims-his-maiden-pole-position-in-budapest.6AfvBzj87NuKD4GAXgj0gJ","file":""},{"a":16.396,"b":24.568,"t":"00:16.40 – 00:24.57","type":"原声","desc":"2024 银石｜F1 车载同期声","orig":"00:47.54 – 00:55.71","cite":"Formula 1","title":"George Russell's Pole Lap | 2024 British Grand Prix | Pirelli","link":"https://www.youtube.com/watch?v=06XagbM8J6I&t=47s","file":""},{"a":24.512,"b":36.42,"t":"00:24.51 – 00:36.42","type":"原声","desc":"2024 拉斯维加斯｜F1 车载同期声","orig":"00:33.05 – 00:44.96","cite":"Formula 1","title":"ONBOARD: George Russell’s 2024 Pirelli Pole Position Award lap at the Las Vegas Grand Prix","link":"https://www.formula1.com/en/latest/article/watch-ride-onboard-with-russell-for-his-magnificent-pole-position-lap-in-las.3eOK5TFuUKF8GDiOv7n2QB","file":""},{"a":36.34,"b":45.0,"t":"00:36.34 – 00:45.00","type":"原声","desc":"2025 新加坡｜F1 车载同期声","orig":"01:25.40 – 01:34.06","cite":"Formula 1","title":"ONBOARD: George Russell’s 2025 Pirelli Pole Position Award lap at the Singapore Grand Prix","link":"https://www.formula1.com/en/latest/article/watch-ride-onboard-as-russell-surges-to-first-singapore-pole-position.2VNI8wSvjcFHAfpaGoZaPY","file":""}],"cover":"Index/F04.jpg","thumb":"Index/F04.jpg"},{"cn":"乔治语听力考试","en":"Russellisms","location":"THREE QUESTIONS    /    GEORGE ON AIR","tag":"到底是谁更激动？","copy":"一段采访，两段电台。听乔治说话，猜他在哪一站。第三题别急着交卷，听听他喊完以后，又是怎么打趣托托的。","secret":"每 15 秒一题。答案出来再听一遍，第二题跟在米克车后面的那个词特别短。最后两秒，乔治正好抬起头。","moments":[[0,"第一题 · 顺风顺水"],[15,"第二题 · 他在追谁"],[30,"第三题 · 欢呼以后"],[35.36,"托托先开口"],[42.88,"加映 · 这是在夸谁"]],"facts":[["https://www.mercedesamgf1.com/news/absolutely-buzzing-to-yabba-dabba-doo-the-dictionary-according-to-george","梅赛德斯｜乔治语词典原文"],["https://www.formula1.com/en/latest/article/russell-promises-to-go-for-it-on-race-day-after-clinching-sensational-p2-in.5l1O8FFvqg2040GXtJ38pd","F1｜2021 斯帕，较早的一次 Absolutely buzzing"],["https://www.fia.com/news/f1-2024-british-grand-prix-post-qualifying-press-conference-transcript","FIA｜2024 英国站排位原话"],["https://www.formula1.com/en/latest/article/russell-absolutely-buzzing-with-home-pole-as-hamilton-hopes-mercedes-pair.1Wm0ge7XY8c47MbxJDpfPL","F1｜银石主场杆位专访"],["https://www.youtube.com/watch?v=2bby2m7jbTo","F1｜跟着米克·舒马赫，乔治说 Crikey"],["https://www.georgerussell63.com/gallery/formula-1-2022-singapore-grand-prix","乔治官网｜2022 新加坡站周末照片"],["https://www.formula1.com/en/latest/article/russell-ecstatic-after-picking-up-the-pieces-from-verstappen-norris.30cLJWqzymdE7F7WqHm5DN","F1｜乔治回顾奥地利站夺冠"],["https://www.georgerussell63.com/gallery/formula-1-2024-austrian-grand-prix","乔治官网｜2024 奥地利站相册"],["https://api.openf1.org/v1/team_radio?session_key=9550&driver_number=63","OpenF1｜奥地利站正赛 63 号电台记录"],["https://livetiming.formula1.com/static/2024/2024-06-30_Austrian_Grand_Prix/2024-06-30_Race/TeamRadio/GEORUS01_63_20240630_162856.mp3","F1 Live Timing｜冲线后的整条电台录音"],["https://www.formula1.com/en/latest/article/the-single-dumbest-thing-ive-done-wolff-reflects-on-embarrassing-radio.2M3VV4joVYFTBKEkwJDhxj","F1｜托托的道歉和乔治的回答"],["https://www.mercedesamgf1.com/news/watch-george-looks-back-on-his-first-150-f1-grands-prix","梅赛德斯｜回顾奥地利夺冠那一天"],["https://www.mercedesamgf1.com/news/george-reacts-your-f1-intro-memes","梅赛德斯｜乔治本人看车迷梗图"],["https://www.youtube.com/watch?v=E7lpu5OrS84","梅赛德斯｜彩蛋原片"]],"notes":["三道题都用真实录音。选择项和中文趣解是为这套影集写的。题面的小波形取自相应的录音片段。","车队词典列出了多次 Absolutely buzzing。斯帕、布达佩斯、银石都有过，片中这一条来自 2024 年英国站。答案揭晓后，画面回到同一段采访的开头。","第二题所用的 Crikey 出自 2022 年新加坡站。它和阿塞拜疆站的 Blimey 在车队词典中互为参照。这里选了有原声和转播字幕的那一句。两位车手同台的笑容来自周末相册。","第三题开头是 2024 奥地利站冲线后的真实欢呼，感叹词按车队词典的写法标出。颁奖和庆祝画面拍摄于赛后。电台中托托为自己在乔治刹车时插话而道歉，两人之间的停顿略有缩短。","最后是另一次拍摄。乔治手上拿着平板，正在夸一位做梗图的车迷。这里保留原声，让他的目光和这句话一起落在片尾。"],"music":"赛后采访与车队电台","poster":"t_mc","position":"54% 26%","thumbpos":"52% 21%","tone":"#f4cc9d","lang":"原声 · 中英词卡","extras":[["Book/Radio.html","玩六题加长版"],["Extras/05a-Buzzing.mp4","第一题"],["Extras/05b-Crikey.mp4","第二题"],["Extras/05c-Yabba.mp4","第三题"]],"id":"05","t":45.0,"duration":"00:45","file":"Films/05-Russellisms.mp4","w":1080,"h":1920,"fps":50,"chapters":[[0,"01　Absolutely buzzing!"],[15,"02　Crikey!"],[30,"03　Yabba Dabba Doo!"]],"rows":[{"a":0,"b":5.56,"t":"00:00.00 – 00:05.56","type":"影像","desc":"第一题，排位赛后采访。裁至人物面部，留到揭晓再看站名","orig":"00:41.00 – 00:46.56","cite":"F1 / F1 Buzz","title":"2024 银石 · 排位赛道边采访","link":"https://www.youtube.com/watch?v=wiMyIRS5_vc&t=41s","file":""},{"a":5.56,"b":6.44,"t":"00:05.56 – 00:06.44","type":"定格","desc":"停在他微笑的那一帧","orig":"00:46.52","cite":"F1 / F1 Buzz","title":"2024 银石 · 排位赛道边采访","link":"https://www.youtube.com/watch?v=wiMyIRS5_vc&t=46s","file":""},{"a":6.44,"b":15,"t":"00:06.44 – 00:15.00","type":"影像","desc":"揭晓，2024 银石。回到这场采访开头，他一边欢呼一边向看台挥手","orig":"00:00.00 – 00:08.56","cite":"F1 / F1 Buzz","title":"2024 银石 · 排位赛道边采访","link":"https://www.youtube.com/watch?v=wiMyIRS5_vc","file":""},{"a":15,"b":17.52,"t":"00:15.00 – 00:17.52","type":"照片","desc":"第二题，周末相册里的头盔与赛车","orig":"","cite":"George Russell","title":"2022 新加坡周末 · 00","link":"https://www.georgerussell63.com/gallery/formula-1-2022-singapore-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/63395359a3f8a50130a3bf1b_20220929-MAMG%20F1_Singapore%20GP_Thursday_Kawka-47.jpg"},{"a":17.52,"b":20.8,"t":"00:17.52 – 00:20.80","type":"照片","desc":"同一周末，俯拍 63 号座舱","orig":"","cite":"George Russell","title":"2022 新加坡周末 · 11","link":"https://www.georgerussell63.com/gallery/formula-1-2022-singapore-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/63395359dcea69ef7a24269f_M338099.jpg"},{"a":20.8,"b":27.84,"t":"00:20.80 – 00:27.84","type":"照片","desc":"揭晓，2022 新加坡。上方为赛道边的摩天轮，下方为 F1 原片中他跟在米克·舒马赫身后的车载　①","orig":"","cite":"George Russell","title":"2022 新加坡周末 · 05","link":"https://www.georgerussell63.com/gallery/formula-1-2022-singapore-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/63395359e851f0fd03e3145f_1019370050-LAT-20220930-F12217_115935SNE35083.jpg"},{"a":20.8,"b":27.84,"t":"00:20.80 – 00:27.84","type":"影像","desc":"揭晓，2022 新加坡。上方为赛道边的摩天轮，下方为 F1 原片中他跟在米克·舒马赫身后的车载　②","orig":"02:46.60 – 02:53.64","cite":"Formula 1","title":"George Russell: Greatest Team Radio Moments","link":"https://www.youtube.com/watch?v=2bby2m7jbTo&t=166s","file":""},{"a":27.84,"b":30.0,"t":"00:27.84 – 00:30.00","type":"照片","desc":"2022 新加坡周末，两位车手同台和街道赛场　①","orig":"","cite":"George Russell","title":"2022 新加坡周末 · 08","link":"https://www.georgerussell63.com/gallery/formula-1-2022-singapore-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/63395359a48ee30eb2eb7006_1019371478-SUT-20221001-F12217_153131LN2_5542.jpg"},{"a":27.84,"b":30.0,"t":"00:27.84 – 00:30.00","type":"照片","desc":"2022 新加坡周末，两位车手同台和街道赛场　②","orig":"","cite":"George Russell","title":"2022 新加坡周末 · 06","link":"https://www.georgerussell63.com/gallery/formula-1-2022-singapore-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/6339535961a7c30b4c7df247_1019370060-LAT-20220930-F12217_120142SNE57725.jpg"},{"a":30.0,"b":32.92,"t":"00:30.00 – 00:32.92","type":"照片","desc":"第三题，车手与车队拥抱","orig":"","cite":"George Russell","title":"2024 奥地利周末 · 08","link":"https://www.georgerussell63.com/gallery/formula-1-2024-austrian-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/6681a58c1d91f46c9582f6e3_George%20Austria%209.jpg"},{"a":32.92,"b":35.36,"t":"00:32.92 – 00:35.36","type":"影像","desc":"车队对谈中展示的同站庆祝照片","orig":"11:33.52 – 11:35.96","cite":"Mercedes-AMG F1","title":"George Looks Back on 150 F1 Grand Prix Starts! 💙","link":"https://www.youtube.com/watch?v=YqA7_H3kcj8&t=693s","file":""},{"a":35.36,"b":39.24,"t":"00:35.36 – 00:39.24","type":"影像","desc":"揭晓，2024 奥地利。车队回顾中，他登上赛车，张开手臂","orig":"11:15.12 – 11:19.00","cite":"Mercedes-AMG F1","title":"George Looks Back on 150 F1 Grand Prix Starts! 💙","link":"https://www.youtube.com/watch?v=YqA7_H3kcj8&t=675s","file":""},{"a":39.24,"b":40.94,"t":"00:39.24 – 00:40.94","type":"照片","desc":"奥地利大奖赛领奖台，乔治举起奖杯","orig":"","cite":"George Russell","title":"2024 奥地利周末 · 04","link":"https://www.georgerussell63.com/gallery/formula-1-2024-austrian-grand-prix","file":"https://cdn.prod.website-files.com/58dfcba5b69675557201525f/6681a58b3fe5ff3563d7da62_George%20Austria%205.jpg"},{"a":40.94,"b":42.88,"t":"00:40.94 – 00:42.88","type":"影像","desc":"同一站的领奖台，乔治喷香槟","orig":"07:41.60 – 07:43.54","cite":"Formula 1","title":"Race Highlights: 2024 Austrian Grand Prix","link":"https://www.formula1.com/en/latest/article/highlights-watch-the-action-from-austria-as-russell-snatches-victory-after.4yJqoexFfEaqSXaCIMADu4","file":""},{"a":42.88,"b":45.0,"t":"00:42.88 – 00:45.00","type":"影像","desc":"独立彩蛋，乔治在看车迷做的梗图时抬起头，夸赞作者","orig":"00:34.60 – 00:36.72","cite":"Mercedes-AMG F1","title":"George Reacts: Your F1 Intro Memes 😆","link":"https://www.youtube.com/watch?v=E7lpu5OrS84&t=34s","file":""},{"a":0,"b":5.56,"t":"00:00.00 – 00:05.56","type":"原声","desc":"乔治在银石排位赛后的原话，从他谈起驾驶乐趣开始","orig":"00:41.00 – 00:46.56","cite":"F1 / F1 Buzz","title":"2024 银石 · 排位赛道边采访","link":"https://www.youtube.com/watch?v=wiMyIRS5_vc&t=41s","file":""},{"a":5.48,"b":6.5,"t":"00:05.48 – 00:06.50","type":"原声","desc":"同一采访的看台欢呼声","orig":"00:05.12 – 00:06.14","cite":"F1 / F1 Buzz","title":"2024 银石 · 排位赛道边采访","link":"https://www.youtube.com/watch?v=wiMyIRS5_vc&t=5s","file":""},{"a":6.44,"b":15,"t":"00:06.44 – 00:15.00","type":"原声","desc":"道边采访开场，乔治向车迷欢呼","orig":"00:00.00 – 00:08.56","cite":"F1 / F1 Buzz","title":"2024 银石 · 排位赛道边采访","link":"https://www.youtube.com/watch?v=wiMyIRS5_vc","file":""},{"a":15,"b":20.8,"t":"00:15.00 – 00:20.80","type":"原声","desc":"先听无线电，乔治说起舒马赫的防守","orig":"02:47.84 – 02:53.64","cite":"Formula 1","title":"George Russell: Greatest Team Radio Moments","link":"https://www.youtube.com/watch?v=2bby2m7jbTo&t=167s","file":""},{"a":20.8,"b":27.84,"t":"00:20.80 – 00:27.84","type":"原声","desc":"揭晓后从这段车载的开头重听，沿用 F1 原片字幕","orig":"02:46.60 – 02:53.64","cite":"Formula 1","title":"George Russell: Greatest Team Radio Moments","link":"https://www.youtube.com/watch?v=2bby2m7jbTo&t=166s","file":""},{"a":27.8,"b":30,"t":"00:27.80 – 00:30.00","type":"原声","desc":"新加坡站同一段车载在无线电之前的底声","orig":"02:46.84 – 02:49.04","cite":"Formula 1","title":"George Russell: Greatest Team Radio Moments","link":"https://www.youtube.com/watch?v=2bby2m7jbTo&t=166s","file":""},{"a":30,"b":35.36,"t":"00:30.00 – 00:35.36","type":"原声","desc":"奥地利正赛，63 号车冲线后最初的欢呼。F1 原始电台录音","orig":"00:03.24 – 00:08.60","cite":"Formula 1 · Live Timing / OpenF1","title":"2024 Austrian Grand Prix · Race · Team radio, car 63","link":"https://livetiming.formula1.com/static/2024/2024-06-30_Austrian_Grand_Prix/2024-06-30_Race/TeamRadio/GEORUS01_63_20240630_162856.mp3","file":""},{"a":35.36,"b":38.86,"t":"00:35.36 – 00:38.86","type":"原声","desc":"同一条冲线后电台。托托·沃尔夫为在刹车时讲话向乔治道歉","orig":"00:26.06 – 00:29.56","cite":"Formula 1 · Live Timing / OpenF1","title":"2024 Austrian Grand Prix · Race · Team radio, car 63","link":"https://livetiming.formula1.com/static/2024/2024-06-30_Austrian_Grand_Prix/2024-06-30_Race/TeamRadio/GEORUS01_63_20240630_162856.mp3","file":""},{"a":38.86,"b":42.88,"t":"00:38.86 – 00:42.88","type":"原声","desc":"乔治说托托刚才太激动了。剪短两人之间的停顿","orig":"00:30.24 – 00:34.26","cite":"Formula 1 · Live Timing / OpenF1","title":"2024 Austrian Grand Prix · Race · Team radio, car 63","link":"https://livetiming.formula1.com/static/2024/2024-06-30_Austrian_Grand_Prix/2024-06-30_Race/TeamRadio/GEORUS01_63_20240630_162856.mp3","file":""},{"a":42.88,"b":45,"t":"00:42.88 – 00:45.00","type":"原声","desc":"车队梗图短片，他抬头夸赞做图的人。与上面的车队电台无关","orig":"00:34.60 – 00:36.72","cite":"Mercedes-AMG F1","title":"George Reacts: Your F1 Intro Memes 😆","link":"https://www.youtube.com/watch?v=E7lpu5OrS84&t=34s","file":""}],"cover":"Index/F05.jpg","thumb":"Index/F05.jpg"}];</script>
+<script>"use strict";
+const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s))
+const v=$('#player'),view=$('.view'),audios=$$('audio')
+const html=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
+const outbound=(u,label,cls='',tip='')=>'<a class="'+cls+'" href="'+html(u)+'" title="'+html(tip||label)+'" target="_blank" rel="noreferrer noopener">'+label+'</a>'
+const stamp=(t,exact=false)=>{const x=Math.floor(t),suffix=exact?(t===85.819?'.819':(t%1).toFixed(2).slice(1)):'';
+ return String(Math.floor(x/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0')+suffix}
+const initial=films.findIndex(f=>'#'+f.id===location.hash)
+let index=-1,continuous=false,err=false
+$('#total').textContent=stamp(Math.round(films.reduce((s,r)=>s+r.t,0)))
+$('#strip').innerHTML=films.map((f,i)=>'<button type="button" class="entry" data-idx="'+i+'" aria-label="选择第 '+(i+1)+' 部 '+html(f.cn)+'"><span class="still"><img src="'+html(f.thumb)+'" style="object-position:'+html(f.thumbpos||f.position||'50% 50%')+'" alt=""><i>'+html(f.id)+'</i><small>'+html(f.duration)+'</small></span><strong>'+html(f.cn)+'</strong></button>').join('')
+function queueText(){
+ let f=films[index]
+ $('#status').textContent=continuous?('连播中　'+f.id+' / '+String(films.length).padStart(2,'0')):f.id+'　/　'+String(films.length).padStart(2,'0')+'　·　'+(f.w>f.h?'横屏':'竖屏')
+ $('#all').textContent=continuous?'结束连播　×':'连播五部　↗'
+}
+function showNotes(f){
+ $('#num').textContent=f.id
+ $('.picked').textContent=$('#chosen').textContent=f.cn
+ $('#tag').textContent=f.tag
+ $('#secret').textContent=f.secret
+ $('#footnotes').innerHTML=f.notes.map(s=>'<p>'+html(s)+'</p>').join('')
+ $('#facts').innerHTML=f.facts.map(([u,s])=>outbound(u,'<span>'+html(s)+'</span><b>↗</b>','fact',s)).join('')
+ $('#jumps').innerHTML=f.moments.map(([at,s])=>'<button type="button" data-time="'+at+'"><time>'+stamp(at,true)+'</time><span>'+html(s)+'</span><b>↗</b></button>').join('')
+ $('#extras').innerHTML=(f.extras||[]).map(([u,s])=>outbound(u,html(s)+'　↗')).join('')
+ $('#count').textContent=f.rows.length+' 条'
+ $('#rows').innerHTML=f.rows.map(r=>{
+  const href=outbound(r.link,html(r.cite)+' ↗','cite',r.title)
+  return '<div class="line"><button type="button" title="从这里播放" class="time" data-time="'+r.a+'">'+html(r.t)+'</button><span class="kind">'+html(r.type)+'</span><span class="desc">'+html(r.desc)+'</span>'+href+(r.file?outbound(r.file,'查看原图 ↗','image'):'<span class="orig">'+html(r.orig)+'</span>')+'</div>'
+ }).join('')
+}
+function selectFilm(i,scroll=false,keep=false){
+ if(i<0||i>=films.length)return
+ if(!keep)continuous=false
+ if(index===i){queueText();if(scroll)focusPlayer();return}
+ index=i
+ const f=films[i]
+ err=false
+ v.pause()
+ $('.error').hidden=true
+ view.classList.remove('started')
+ view.classList.toggle('portrait',f.h>f.w)
+ document.documentElement.style.setProperty('--tone',f.tone)
+ view.style.setProperty('--pos',f.position||'50% 50%')
+ $('#location').textContent=f.location
+ $('#cn').textContent=f.cn
+ $('#cn').className=(f.cn.length>=7?'long ':'')+(/[A-Z]/.test(f.cn)?'english':'')
+ $('#en').textContent=f.en
+ $('#duration').textContent=f.duration
+ $('#shape').textContent=f.h>f.w?'9:16':'16:9'
+ $('#copy').textContent=f.copy
+ $('#lang').textContent=f.lang||'原声 · 中文字幕'
+ $('#direct').href=f.file
+ v.setAttribute('aria-label','第 '+(i+1)+' 部《'+f.cn+'》')
+ v.setAttribute('poster',f.cover)
+ v.controls=false
+ v.src=f.file
+ v.load()
+ $('#play span:last-child').textContent='播放本片';$('#play').classList.remove('paused')
+ $$('.entry').forEach((e,j)=>e.setAttribute('aria-pressed',String(i===j)))
+ queueText();showNotes(f)
+ if(scroll)focusPlayer()
+}
+function focusPlayer(){
+ if(innerWidth<681||view.getBoundingClientRect().top<0||view.getBoundingClientRect().bottom>innerHeight)$('.stage').scrollIntoView({block:'start'})
+}
+function start(at=null){
+ audios.forEach(x=>x.pause())
+ v.controls=true
+ view.classList.add('started')
+ if(at!==null)v.currentTime=at
+ if(v.ended)v.currentTime=0
+ const promise=v.play()
+ if(promise)promise.catch(e=>{if(e.name==='AbortError')return;if(e.name==='NotAllowedError'){continuous=false;queueText();return}problem()})
+}
+function problem(){if(!v.error&&!err)return;err=true;$('.error').hidden=false;view.classList.remove('started');continuous=false;queueText()}
+v.addEventListener('error',problem)
+v.addEventListener('play',()=>{
+ view.classList.add('started');v.controls=true
+ audios.forEach(a=>a.pause())
+ $('#play span:last-child').textContent='暂停';$('#play').classList.add('paused')
+})
+v.addEventListener('pause',()=>{
+ $('#play span:last-child').textContent=v.ended?'再看一遍':v.currentTime>.08?'继续播放':'播放本片'
+ $('#play').classList.remove('paused')
+})
+v.addEventListener('ended',()=>{
+ if(continuous&&index<films.length-1){selectFilm(index+1,false,true);start(0);return}
+ continuous=false;queueText();$('#play span:last-child').textContent='再看一遍'
+})
+$('#coverplay').onclick=()=>start()
+$('#play').onclick=()=>{if(v.paused){focusPlayer();start()}else v.pause()}
+$('#all').onclick=()=>{
+ if(continuous){continuous=false;queueText();return}
+ continuous=true
+ if(index!==0)selectFilm(0,true,true)
+ queueText();focusPlayer();start(0)
+}
+$('#strip').addEventListener('click',e=>{const b=e.target.closest('[data-idx]');if(b){selectFilm(Number(b.dataset.idx),true)}})
+document.addEventListener('click',e=>{const p=e.target.closest('[data-time]');if(p){continuous=false;queueText();focusPlayer();start(Number(p.dataset.time))}})
+audios.forEach(a=>a.addEventListener('play',()=>{continuous=false;queueText();v.pause();audios.filter(b=>b!==a).forEach(b=>b.pause())}))
+document.querySelector('a[href="#archive"]').addEventListener('click',()=>{$('#credits').open=true})
+if(location.hash==='#archive')$('#credits').open=true
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||['INPUT','TEXTAREA','VIDEO','SUMMARY','BUTTON','AUDIO','A'].includes(e.target.tagName))return
+ if(e.code==='Space'){e.preventDefault();$('#play').click()}
+ if(e.code==='ArrowLeft'||e.code==='ArrowRight'){e.preventDefault();let n=v.currentTime+(e.code==='ArrowLeft'?-5:5);if(!v.paused||view.classList.contains('started'))v.currentTime=Math.min(films[index].t-.03,Math.max(0,n))}
+})
+selectFilm(initial<0?0:initial)
+
+
+// Keep the film and the listening room from playing over one another.
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a')
+ if(!a)return
+ const link=a.getAttribute('href')||''
+ if(/(\.mp4|Radio\.html)(?:$|#)/.test(link)){
+  v.pause();audios.forEach(x=>x.pause());continuous=false;queueText()
+ }
+})
+</script></body></html>
