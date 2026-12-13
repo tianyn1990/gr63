@@ -16,3 +16,5 @@ __MACOSX/
 *.pem
 __pycache__/
 node_modules/
+
+/_site/
