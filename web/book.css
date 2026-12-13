@@ -1,0 +1,50 @@
+/* Keep the original dimensions on paper. Use the available width on screen. */
+@media screen {
+  html {-webkit-text-size-adjust:100%}
+  .return-link {display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-size:14px}
+  .return-link a:hover {text-decoration:underline;text-underline-offset:4px}
+  .return-link i {font-size:34px}
+  .sleeve main {width:min(120mm, 92vw);container-type:inline-size}
+  .sleeve .sheet {width:100cqw;height:100cqw;padding:4.17cqw 5cqw}
+  .sleeve .sheet header {font-size:2.25cqw!important}
+  .sleeve h1 {font-size:18.33cqw;margin:2.5cqw 0 2.9cqw}
+  .sleeve .art {width:90cqw;height:53.08cqw}
+  .sleeve .bottom {height:11.17cqw;border-width:0 0 .25cqw}
+  .sleeve .bottom b {font-size:6.67cqw}
+  .sleeve .bottom p {font-size:3.62cqw}
+  .sleeve .back .art {margin-top:3.17cqw;height:45cqw}
+  .sleeve .notes {margin-top:2.92cqw;gap:2.75cqw}
+  .sleeve .notes p {font-size:2.64cqw}
+  .sleeve .notes .mono {font-size:2.03cqw;margin-top:1cqw}
+  .sleeve .qr {width:17.75cqw;height:17.75cqw}
+  .sleeve footer {font-size:1.9cqw;bottom:3.75cqw}
+}
+@media screen and (max-width:750px) {
+  body.copse {width:auto;padding:24px 0}
+  .copse main {width:min(92vw, 510px)}
+  .copse .sheet {width:100%;height:auto;display:block}
+  .copse .main {width:100%;padding:6%}
+  .copse .stub {width:100%;padding:5% 6%;border:0;border-top:2px dashed var(--ink);display:grid;
+    grid-template-columns:1fr 86px;text-align:left;align-items:center}
+  .copse .stub i {margin:3px 0;font-size:52px}
+  .copse .stub .qr {grid-area:1 / 2 / 5 / 3;width:86px}
+  .copse .stub p {font-size:14px;margin-top:3px}
+  .copse .stub span {font-size:10px;margin-top:6px}
+  .copse h1 {font-size:clamp(38px,10vw,55px);margin-top:16px}
+  .copse h1 i {font-size:1.1em}
+  .copse .stats {margin-top:21px;gap:5px}
+  .copse .stats>div {min-width:0}
+  .copse .stats span {font-size:clamp(9px,2.55vw,12px)}
+  .copse strong {font-size:clamp(21px,6.3vw,30px)}
+  .copse label {font-size:14px;margin-top:20px}
+  .copse .line {height:41px}
+  .copse input {font-size:16px;padding:5px 0}
+  .copse input::placeholder {font-size:13px}
+  .copse aside {flex-direction:column;align-items:stretch;gap:18px}
+  .copse button {align-self:start}
+}
+@media screen and (max-width:350px) {
+  .copse header {font-size:8px}
+  .sleeve .nav,.sleeve .out {font-size:12px}
+  .copse input::placeholder {font-size:12px}
+}

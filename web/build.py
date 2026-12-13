@@ -65,10 +65,28 @@ def make_lite(out, film, start):
     film["lite"] = dest.relative_to(out).as_posix()
 
 
+def book_page(path):
+    text = path.read_text().replace("../63.html#", "../#")
+    text = text.replace("车迷私人收藏", "车迷制作").replace("私人纪念", "车迷纪念")
+    text = text.replace("img-src data:", "img-src 'self' data:")
+    icon = '<link rel="icon" href="../63.svg" type="image/svg+xml">'
+    text = text.replace("<title>", icon + "<title>", 1)
+    if path.stem in ("Copse", "Gold-Dust"):
+        name = "copse" if path.stem == "Copse" else "sleeve"
+        text = text.replace("<body>", f'<link rel="stylesheet" href="../book.css"><body class="{name}">', 1)
+        # The offline files set a fixed virtual viewport for the print-sized sheets.
+        text = text.replace("if(innerWidth<728){document.querySelector('meta[name=viewport]').content='width=742';}", "")
+        text = text.replace("if(innerWidth<492)document.querySelector('meta[name=viewport]').content='width=498'", "")
+        if name == "copse":
+            text = text.replace("<main>", '<main><nav class="return-link screen"><i>63</i>'
+                                '<a href="../#01">←　返回放映厅</a></nav>', 1)
+    return text
+
+
 def build(archive, out):
     # Use a new staging directory. Only allow explicitly selected site assets.
     out.mkdir(parents=True)
-    for name in ("index.html", "site.css", "63.svg", "player.js"):
+    for name in ("index.html", "site.css", "book.css", "63.svg", "player.js"):
         shutil.copyfile(WEB / name, out / name)
     shutil.copyfile(out / "index.html", out / "63.html")
     for folder, patterns in (("Index", ("*.jpg", "*.csv")),
@@ -78,9 +96,7 @@ def build(archive, out):
         for pattern in patterns:
             for p in (SOURCE / folder).glob(pattern):
                 if p.suffix == ".html":
-                    text = p.read_text().replace("../63.html#", "../#")
-                    text = text.replace("车迷私人收藏", "车迷制作").replace("私人纪念", "车迷纪念")
-                    (dest / p.name).write_text(text)
+                    (dest / p.name).write_text(book_page(p))
                 else:
                     shutil.copyfile(p, dest / p.name)
     prepare_videos(archive, out)
